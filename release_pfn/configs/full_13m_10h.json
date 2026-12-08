@@ -1,0 +1,36 @@
+{
+  "name": "full_13m_10h",
+  "model": {
+    "d_model": 256,
+    "num_layers": 12,
+    "num_heads": 8,
+    "d_ff": 1024,
+    "num_bins": 100,
+    "dropout": 0.0,
+    "n_meta_cols": 3,
+    "head_version": "full_support_half_normal_v2"
+  },
+  "prior": {
+    "max_formulation_features": 24,
+    "min_formulation_features": 6,
+    "n_src_curves_min": 10,
+    "n_src_curves_max": 30,
+    "pts_per_src_min": 6,
+    "pts_per_src_max": 18,
+    "pts_target_total_min": 10,
+    "pts_target_total_max": 24,
+    "k_early_choices": [0, 1, 2, 3, 5],
+    "k_early_probs": [0.20, 0.18, 0.22, 0.22, 0.18],
+    "max_ctx_len": 320
+  },
+  "training": {
+    "max_steps": 80000,
+    "batch_size": 32,
+    "grad_accum": 1,
+    "lr": 0.0004,
+    "weight_decay": 0.01,
+    "warmup_steps": 2500,
+    "eval_every": 2500,
+    "save_every": 10000
+  }
+}

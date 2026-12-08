@@ -1,0 +1,71 @@
+{
+  "expected_rows_per_model": 3616,
+  "models": {
+    "lightgbm": {
+      "present_rows": 3616,
+      "missing_rows": 0,
+      "complete": true
+    },
+    "lightgbm_all_source": {
+      "present_rows": 3616,
+      "missing_rows": 0,
+      "complete": true
+    },
+    "mean_curve": {
+      "present_rows": 3616,
+      "missing_rows": 0,
+      "complete": true
+    },
+    "mean_curve_all_source": {
+      "present_rows": 3616,
+      "missing_rows": 0,
+      "complete": true
+    },
+    "mechanistic_fit": {
+      "present_rows": 3616,
+      "missing_rows": 0,
+      "complete": true
+    },
+    "mechanistic_fit_all_source": {
+      "present_rows": 3616,
+      "missing_rows": 0,
+      "complete": true
+    },
+    "release_pfn_4m_full_s20261202_bag8": {
+      "present_rows": 3616,
+      "missing_rows": 0,
+      "complete": true
+    },
+    "residual_ridge": {
+      "present_rows": 3616,
+      "missing_rows": 0,
+      "complete": true
+    },
+    "residual_ridge_all_source": {
+      "present_rows": 3616,
+      "missing_rows": 0,
+      "complete": true
+    },
+    "ridge": {
+      "present_rows": 3616,
+      "missing_rows": 0,
+      "complete": true
+    },
+    "ridge_all_source": {
+      "present_rows": 3616,
+      "missing_rows": 0,
+      "complete": true
+    },
+    "xgboost": {
+      "present_rows": 3616,
+      "missing_rows": 0,
+      "complete": true
+    },
+    "xgboost_all_source": {
+      "present_rows": 3616,
+      "missing_rows": 0,
+      "complete": true
+    }
+  },
+  "all_complete": true
+}

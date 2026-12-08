@@ -1,0 +1,28 @@
+Wrote 3616 curve predictions to results/bagged_sensitivity/release_pfn_4m_full_s20261202_bag8_predictions.csv
+Wrote 32048 pointwise predictions to results/bagged_sensitivity/release_pfn_4m_full_s20261202_bag8_pointwise.csv.gz
+{
+  "tag": "release_pfn_4m_full_s20261202_bag8",
+  "max_bags": 8,
+  "max_src_rows": 251,
+  "elapsed_seconds": 358.980286744998,
+  "regimes": {
+    "lai_bannigan_lodgo": {
+      "n_splits": 899,
+      "mean_bags": 8.0,
+      "mean_unique_source_row_coverage": 0.5795300967329291,
+      "sibling_exposed_fraction": 0.0
+    },
+    "lai_bannigan_lofo": {
+      "n_splits": 899,
+      "mean_bags": 8.0,
+      "mean_unique_source_row_coverage": 0.5301473341855161,
+      "sibling_exposed_fraction": 0.9666295884315906
+    },
+    "microsphere_lit_ext": {
+      "n_splits": 10,
+      "mean_bags": 8.0,
+      "mean_unique_source_row_coverage": 0.5269962982548917,
+      "sibling_exposed_fraction": 0.0
+    }
+  }
+}

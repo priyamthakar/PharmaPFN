@@ -1,0 +1,421 @@
+[2026-12-03T00:42:29Z] Persistent /jfs sync watcher PID=26068
+==================================================================
+[2026-12-03T00:42:29Z] STAGE 1: Locked Phase 3 — Primary 4-Arm 4.11M Eval (1,965 folds each)
+==================================================================
+[2026-12-03T00:42:29Z] [EVAL] Arm full (step_30000.pt) -> results/eval_ablation_full
+Wrote 1965 split results and 45 summaries to results/eval_ablation_full
+Folds 1965/1965 | ok 1965 | error 0 | skipped 0
+[2026-12-03T00:44:54Z] Synced results -> /jfs/workspaces/workspace-4f5483a9-5c5a-48b2-98fb-f3fbb79bd561/FormulationPFN_backup
+[2026-12-03T00:44:54Z] [EVAL] Arm generic (step_30000.pt) -> results/eval_ablation_generic
+Wrote 1965 split results and 45 summaries to results/eval_ablation_generic
+Folds 1965/1965 | ok 1965 | error 0 | skipped 0
+[2026-12-03T00:47:19Z] Synced results -> /jfs/workspaces/workspace-4f5483a9-5c5a-48b2-98fb-f3fbb79bd561/FormulationPFN_backup
+[2026-12-03T00:47:19Z] [EVAL] Arm batch_only (step_30000.pt) -> results/eval_ablation_batch_only
+Wrote 1965 split results and 45 summaries to results/eval_ablation_batch_only
+Folds 1965/1965 | ok 1965 | error 0 | skipped 0
+[2026-12-03T00:49:48Z] Synced results -> /jfs/workspaces/workspace-4f5483a9-5c5a-48b2-98fb-f3fbb79bd561/FormulationPFN_backup
+[2026-12-03T00:49:48Z] [EVAL] Arm mixture_only (step_30000.pt) -> results/eval_ablation_mixture_only
+Wrote 1965 split results and 45 summaries to results/eval_ablation_mixture_only
+Folds 1965/1965 | ok 1965 | error 0 | skipped 0
+[2026-12-03T00:52:12Z] Synced results -> /jfs/workspaces/workspace-4f5483a9-5c5a-48b2-98fb-f3fbb79bd561/FormulationPFN_backup
+==================================================================
+[2026-12-03T00:52:12Z] STAGE 2: Locked + Extended Phase 4A — TabICLv2 (GPU) + Parallel CPU Baselines
+==================================================================
+[2026-12-03T00:52:12Z] [SMOKE] Testing TabICLv2 CUDA + quantiles on 2 splits (including largest LNPDB task)
+Traceback (most recent call last):
+  File "/home/user/FormulationPFN/scripts/04_run_baselines.py", line 609, in <module>
+    main()
+  File "/home/user/FormulationPFN/scripts/04_run_baselines.py", line 565, in main
+    selected = eval_common.select_tasks(tasks, args.task_filter)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/FormulationPFN/scripts/03_eval_cross_lab_kshot.py", line 124, in select_tasks
+    raise ValueError(f"Unknown task(s) in --task-filter: {missing}; available: {sorted(tasks)}")
+ValueError: Unknown task(s) in --task-filter: ['lnpdb_transfection_by_pmid']; available: ['liposomedb_ee_pct', 'liposomedb_pdi', 'liposomedb_size_nm', 'liposomedb_zeta_mv', 'lnp_atlas_ee_pct', 'lnp_atlas_pdi', 'lnp_atlas_size_nm', 'lnpdb_luminescence_norm', 'mabvisc_log10_cp_by_source']
+[WARN] TabICLv2 smoke returned non-zero; check log!
+[2026-12-03T00:52:18Z] [START] Launching TabICLv2 (GPU) + 10 CPU baselines (6 concurrent workers)
+[2026-12-03T00:52:19Z] [CPU-SHARD] Starting DummyMedian
+[2026-12-03T00:52:19Z] [CPU-SHARD] Starting Ridge
+[2026-12-03T00:52:19Z] [CPU-SHARD] Starting ResidualRidge
+[2026-12-03T00:52:19Z] [CPU-SHARD] Starting LightGBM
+[2026-12-03T00:52:19Z] [CPU-SHARD] Starting XGBoost
+[2026-12-03T00:52:45Z] [CPU-SHARD] Starting ExtraTrees
+[2026-12-03T00:52:55Z] [CPU-SHARD] Starting MLP
+[2026-12-03T00:52:55Z] [CPU-SHARD] Starting CatBoost
+[2026-12-03T00:57:50Z] [CPU-SHARD] Starting ResidualCatBoost
+[2026-12-03T01:00:10Z] [CPU-SHARD] Starting GP
+[2026-12-03T01:35:01Z] [SHARDS-DONE] All baseline workers finished (failures=0)
+--- Shard DummyMedian ---
+[RUN] DummyMedian: no reusable shard ([Errno 2] No such file or directory: 'results/eval_baselines_shards/DummyMedian.json')
+      model   ok  error  skipped  fallback  interval_ok
+DummyMedian 1965      0        0         0            0
+--- Shard Ridge ---
+[RUN] Ridge: no reusable shard ([Errno 2] No such file or directory: 'results/eval_baselines_shards/Ridge.json')
+model   ok  error  skipped  fallback  interval_ok
+Ridge 1965      0        0         0            0
+--- Shard ResidualRidge ---
+[RUN] ResidualRidge: no reusable shard ([Errno 2] No such file or directory: 'results/eval_baselines_shards/ResidualRidge.json')
+        model   ok  error  skipped  fallback  interval_ok
+ResidualRidge 1965      0        0         0            0
+--- Shard LightGBM ---
+[RUN] LightGBM: no reusable shard ([Errno 2] No such file or directory: 'results/eval_baselines_shards/LightGBM.json')
+   model   ok  error  skipped  fallback  interval_ok
+LightGBM 1965      0        0         0            0
+--- Shard XGBoost ---
+[RUN] XGBoost: no reusable shard ([Errno 2] No such file or directory: 'results/eval_baselines_shards/XGBoost.json')
+  model   ok  error  skipped  fallback  interval_ok
+XGBoost 1965      0        0         0            0
+--- Shard ExtraTrees ---
+[RUN] ExtraTrees: no reusable shard ([Errno 2] No such file or directory: 'results/eval_baselines_shards/ExtraTrees.json')
+     model   ok  error  skipped  fallback  interval_ok
+ExtraTrees 1965      0        0         0            0
+--- Shard MLP ---
+/home/user/FormulationPFN/.venv/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/home/user/FormulationPFN/.venv/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.
+  warnings.warn(
+model   ok  error  skipped  fallback  interval_ok
+  MLP 1965      0        0         0            0
+--- Shard CatBoost ---
+[RUN] CatBoost: no reusable shard ([Errno 2] No such file or directory: 'results/eval_baselines_shards/CatBoost.json')
+   model   ok  error  skipped  fallback  interval_ok
+CatBoost 1965      0        0         0            0
+--- Shard ResidualCatBoost ---
+[RUN] ResidualCatBoost: no reusable shard ([Errno 2] No such file or directory: 'results/eval_baselines_shards/ResidualCatBoost.json')
+           model   ok  error  skipped  fallback  interval_ok
+ResidualCatBoost 1965      0        0         0            0
+--- Shard GP ---
+/home/user/FormulationPFN/.venv/lib/python3.12/site-packages/sklearn/gaussian_process/kernels.py:445: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__length_scale is close to the specified lower bound 0.01. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+/home/user/FormulationPFN/.venv/lib/python3.12/site-packages/sklearn/gaussian_process/kernels.py:445: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__length_scale is close to the specified lower bound 0.01. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+model   ok  error  skipped  fallback  interval_ok
+   GP 1965      0        0         0         1965
+--- Shard TabICLv2 ---
+[RUN] TabICLv2: no reusable shard ([Errno 2] No such file or directory: 'results/eval_baselines_shards/TabICLv2.json')
+Checkpoint 'tabicl-regressor-v2-20260212.ckpt' not cached.
+ Downloading from Hugging Face Hub (jingang/TabICL).
+
+   model   ok  error  skipped  fallback  interval_ok
+TabICLv2 1965      0        0         0         1965
+           model   ok  error  skipped  fallback  interval_ok
+     DummyMedian 1965      0        0         0            0
+           Ridge 1965      0        0         0            0
+   ResidualRidge 1965      0        0         0            0
+      ExtraTrees 1965      0        0         0            0
+             MLP 1965      0        0         0            0
+              GP 1965      0        0         0         1965
+         XGBoost 1965      0        0         0            0
+        LightGBM 1965      0        0         0            0
+        CatBoost 1965      0        0         0            0
+ResidualCatBoost 1965      0        0         0            0
+        TabICLv2 1965      0        0         0         1965
+[2026-12-03T01:38:00Z] Synced results -> /jfs/workspaces/workspace-4f5483a9-5c5a-48b2-98fb-f3fbb79bd561/FormulationPFN_backup
+==================================================================
+[2026-12-03T01:38:00Z] STAGE 3: RQ5 Comparative mAb Antibody-Disjoint Holdout (165 folds)
+==================================================================
+Wrote 165 split results and 5 summaries to results/eval_antibody_disjoint_full
+Folds 165/165 | ok 165 | error 0 | skipped 0
+Wrote 165 split results and 5 summaries to results/eval_antibody_disjoint_generic
+Folds 165/165 | ok 165 | error 0 | skipped 0
+Wrote 165 split results and 5 summaries to results/eval_antibody_disjoint_batch_only
+Folds 165/165 | ok 165 | error 0 | skipped 0
+Wrote 165 split results and 5 summaries to results/eval_antibody_disjoint_mixture_only
+Folds 165/165 | ok 165 | error 0 | skipped 0
+[RUN] DummyMedian: no reusable shard ([Errno 2] No such file or directory: 'results/eval_antibody_disjoint_baselines/shards/DummyMedian.json')
+[RUN] ResidualRidge: no reusable shard ([Errno 2] No such file or directory: 'results/eval_antibody_disjoint_baselines/shards/ResidualRidge.json')
+[RUN] CatBoost: no reusable shard ([Errno 2] No such file or directory: 'results/eval_antibody_disjoint_baselines/shards/CatBoost.json')
+[RUN] ResidualCatBoost: no reusable shard ([Errno 2] No such file or directory: 'results/eval_antibody_disjoint_baselines/shards/ResidualCatBoost.json')
+[RUN] TabICLv2: no reusable shard ([Errno 2] No such file or directory: 'results/eval_antibody_disjoint_baselines/shards/TabICLv2.json')
+           model  ok  error  skipped  fallback  interval_ok
+     DummyMedian 165      0        0         0            0
+   ResidualRidge 165      0        0         0            0
+        CatBoost 165      0        0         0            0
+ResidualCatBoost 165      0        0         0            0
+        TabICLv2 165      0        0         0          165
+[2026-12-03T01:45:00Z] Synced results -> /jfs/workspaces/workspace-4f5483a9-5c5a-48b2-98fb-f3fbb79bd561/FormulationPFN_backup
+==================================================================
+[2026-12-03T01:45:00Z] STAGE 4: Locked + Extended Phase 4B — Multi-Learner Paired Active Learning
+==================================================================
+Wrote 5700 steps from 285 paired episodes to results/active_learning_full
+[2026-12-03T01:53:45Z] Synced results -> /jfs/workspaces/workspace-4f5483a9-5c5a-48b2-98fb-f3fbb79bd561/FormulationPFN_backup
+[AL MERGE] curves=0 rows across 0 learners; aucs=36 rows
+[2026-12-03T02:27:27Z] Synced results -> /jfs/workspaces/workspace-4f5483a9-5c5a-48b2-98fb-f3fbb79bd561/FormulationPFN_backup
+[2026-12-03T02:27:27Z] MILESTONE 1: ALL PRIMARY PROTOCOL_LOCK RESULTS COMPLETE!
+==================================================================
+[2026-12-03T02:27:27Z] STAGE 6: Astra Secondary — Independent full 4.11M Seeds 43 & 44 + 3-Seed Mixture Ensemble
+==================================================================
+[2026-12-03T02:27:27Z] [TRAIN] Secondary full 4.11M seed=43 -> results/secondary_full_4m_seed43
+FormulationPFN (full) params: 4,110,948 on cuda | effective batch 32 (32 x 1)
+[step    100/30000] lr=3.33e-05 | nll=1.5413 | 41.0 eps/s
+[step    200/30000] lr=6.67e-05 | nll=1.5037 | 94.8 eps/s
+[step    300/30000] lr=1.00e-04 | nll=1.4785 | 95.4 eps/s
+[step    400/30000] lr=1.33e-04 | nll=1.4973 | 91.6 eps/s
+[step    500/30000] lr=1.67e-04 | nll=1.5089 | 93.9 eps/s
+[step    600/30000] lr=2.00e-04 | nll=1.4863 | 93.0 eps/s
+[step    700/30000] lr=2.33e-04 | nll=1.4784 | 96.3 eps/s
+[step    800/30000] lr=2.67e-04 | nll=1.4917 | 88.0 eps/s
+[step    900/30000] lr=3.00e-04 | nll=1.4634 | 98.2 eps/s
+[step   1000/30000] lr=3.33e-04 | nll=1.3622 | 94.1 eps/s
+[step   1100/30000] lr=3.67e-04 | nll=1.2419 | 92.8 eps/s
+[step   1200/30000] lr=4.00e-04 | nll=1.1998 | 90.2 eps/s
+[step   1300/30000] lr=4.33e-04 | nll=1.1695 | 96.1 eps/s
+[step   1400/30000] lr=4.67e-04 | nll=1.1743 | 95.8 eps/s
+[step   1500/30000] lr=5.00e-04 | nll=1.1338 | 91.8 eps/s
+  [VAL step 1500] val_nll=1.1194 | val_mae=0.5971 | val_cov90=0.9031 | val_winkler90=3.4900 | val_crps=0.4267
+[step   1600/30000] lr=5.00e-04 | nll=1.1414 | 52.0 eps/s
+[step   1700/30000] lr=5.00e-04 | nll=1.0938 | 93.9 eps/s
+[step   1800/30000] lr=5.00e-04 | nll=1.0799 | 92.8 eps/s
+[step   1900/30000] lr=5.00e-04 | nll=1.0980 | 94.1 eps/s
+[step   2000/30000] lr=5.00e-04 | nll=1.0608 | 91.9 eps/s
+[step   2100/30000] lr=4.99e-04 | nll=1.0624 | 88.2 eps/s
+[step   2200/30000] lr=4.99e-04 | nll=1.0628 | 93.1 eps/s
+[step   2300/30000] lr=4.99e-04 | nll=1.0569 | 89.8 eps/s
+[step   2400/30000] lr=4.99e-04 | nll=1.0667 | 97.5 eps/s
+[step   2500/30000] lr=4.99e-04 | nll=1.0387 | 94.7 eps/s
+[step   2600/30000] lr=4.98e-04 | nll=1.0414 | 95.9 eps/s
+[step   2700/30000] lr=4.98e-04 | nll=1.0355 | 92.3 eps/s
+[step   2800/30000] lr=4.98e-04 | nll=1.0385 | 95.5 eps/s
+[step   2900/30000] lr=4.97e-04 | nll=1.0282 | 94.4 eps/s
+[step   3000/30000] lr=4.97e-04 | nll=1.0282 | 94.6 eps/s
+  [VAL step 3000] val_nll=1.0204 | val_mae=0.5507 | val_cov90=0.9097 | val_winkler90=3.1206 | val_crps=0.3976
+[step   3100/30000] lr=4.96e-04 | nll=1.0089 | 53.1 eps/s
+[step   3200/30000] lr=4.96e-04 | nll=1.0111 | 96.3 eps/s
+[step   3300/30000] lr=4.95e-04 | nll=1.0436 | 93.5 eps/s
+[step   3400/30000] lr=4.95e-04 | nll=1.0078 | 95.2 eps/s
+[step   3500/30000] lr=4.94e-04 | nll=1.0156 | 94.5 eps/s
+[step   3600/30000] lr=4.94e-04 | nll=1.0228 | 97.2 eps/s
+[step   3700/30000] lr=4.93e-04 | nll=1.0121 | 93.6 eps/s
+[step   3800/30000] lr=4.92e-04 | nll=1.0121 | 89.7 eps/s
+[step   3900/30000] lr=4.92e-04 | nll=0.9916 | 93.5 eps/s
+[step   4000/30000] lr=4.91e-04 | nll=1.0082 | 96.1 eps/s
+[step   4100/30000] lr=4.90e-04 | nll=1.0113 | 98.3 eps/s
+[step   4200/30000] lr=4.90e-04 | nll=0.9946 | 95.1 eps/s
+[step   4300/30000] lr=4.89e-04 | nll=0.9966 | 95.7 eps/s
+[step   4400/30000] lr=4.88e-04 | nll=0.9927 | 93.3 eps/s
+[step   4500/30000] lr=4.87e-04 | nll=0.9866 | 95.5 eps/s
+  [VAL step 4500] val_nll=0.9854 | val_mae=0.5480 | val_cov90=0.9096 | val_winkler90=3.0817 | val_crps=0.3882
+[step   4600/30000] lr=4.86e-04 | nll=0.9759 | 71.9 eps/s
+[step   4700/30000] lr=4.85e-04 | nll=0.9846 | 133.9 eps/s
+[step   4800/30000] lr=4.84e-04 | nll=0.9958 | 125.3 eps/s
+[step   4900/30000] lr=4.84e-04 | nll=0.9770 | 127.0 eps/s
+[step   5000/30000] lr=4.83e-04 | nll=0.9912 | 124.3 eps/s
+[step   5100/30000] lr=4.82e-04 | nll=0.9875 | 116.0 eps/s
+[step   5200/30000] lr=4.81e-04 | nll=0.9740 | 120.0 eps/s
+[step   5300/30000] lr=4.79e-04 | nll=0.9636 | 132.5 eps/s
+[step   5400/30000] lr=4.78e-04 | nll=0.9916 | 129.6 eps/s
+[step   5500/30000] lr=4.77e-04 | nll=0.9669 | 129.0 eps/s
+[step   5600/30000] lr=4.76e-04 | nll=0.9694 | 121.7 eps/s
+[step   5700/30000] lr=4.75e-04 | nll=0.9727 | 123.6 eps/s
+[step   5800/30000] lr=4.74e-04 | nll=0.9754 | 125.7 eps/s
+[step   5900/30000] lr=4.73e-04 | nll=0.9657 | 128.9 eps/s
+[step   6000/30000] lr=4.71e-04 | nll=0.9653 | 136.1 eps/s
+  [VAL step 6000] val_nll=0.9580 | val_mae=0.5285 | val_cov90=0.9209 | val_winkler90=2.9793 | val_crps=0.3798
+[step   6100/30000] lr=4.70e-04 | nll=0.9589 | 74.4 eps/s
+[step   6200/30000] lr=4.69e-04 | nll=0.9749 | 119.9 eps/s
+[step   6300/30000] lr=4.68e-04 | nll=0.9502 | 123.0 eps/s
+[step   6400/30000] lr=4.66e-04 | nll=0.9650 | 124.8 eps/s
+[step   6500/30000] lr=4.65e-04 | nll=0.9654 | 126.6 eps/s
+[step   6600/30000] lr=4.63e-04 | nll=0.9498 | 140.5 eps/s
+[step   6700/30000] lr=4.62e-04 | nll=0.9409 | 132.4 eps/s
+[step   6800/30000] lr=4.61e-04 | nll=0.9687 | 128.1 eps/s
+[step   6900/30000] lr=4.59e-04 | nll=0.9627 | 128.3 eps/s
+[step   7000/30000] lr=4.58e-04 | nll=0.9534 | 126.3 eps/s
+[step   7100/30000] lr=4.56e-04 | nll=0.9633 | 118.7 eps/s
+[step   7200/30000] lr=4.55e-04 | nll=0.9534 | 127.3 eps/s
+[step   7300/30000] lr=4.53e-04 | nll=0.9674 | 136.1 eps/s
+[step   7400/30000] lr=4.52e-04 | nll=0.9498 | 131.0 eps/s
+[step   7500/30000] lr=4.50e-04 | nll=0.9514 | 125.3 eps/s
+  [VAL step 7500] val_nll=0.9397 | val_mae=0.5269 | val_cov90=0.8821 | val_winkler90=2.9685 | val_crps=0.3769
+[step   7600/30000] lr=4.48e-04 | nll=0.9431 | 74.5 eps/s
+[step   7700/30000] lr=4.47e-04 | nll=0.9527 | 123.4 eps/s
+[step   7800/30000] lr=4.45e-04 | nll=0.9634 | 132.1 eps/s
+[step   7900/30000] lr=4.43e-04 | nll=0.9449 | 144.7 eps/s
+[step   8000/30000] lr=4.42e-04 | nll=0.9431 | 142.8 eps/s
+[step   8100/30000] lr=4.40e-04 | nll=0.9677 | 143.4 eps/s
+[step   8200/30000] lr=4.38e-04 | nll=0.9649 | 99.4 eps/s
+[step   8300/30000] lr=4.36e-04 | nll=0.9271 | 97.1 eps/s
+[step   8400/30000] lr=4.35e-04 | nll=0.9465 | 90.7 eps/s
+[step   8500/30000] lr=4.33e-04 | nll=0.9449 | 93.1 eps/s
+[step   8600/30000] lr=4.31e-04 | nll=0.9479 | 96.4 eps/s
+[step   8700/30000] lr=4.29e-04 | nll=0.9468 | 94.2 eps/s
+[step   8800/30000] lr=4.27e-04 | nll=0.9330 | 92.8 eps/s
+[step   8900/30000] lr=4.25e-04 | nll=0.9385 | 93.3 eps/s
+[step   9000/30000] lr=4.23e-04 | nll=0.9306 | 92.8 eps/s
+  [VAL step 9000] val_nll=0.9317 | val_mae=0.5217 | val_cov90=0.8919 | val_winkler90=2.9261 | val_crps=0.3745
+[step   9100/30000] lr=4.21e-04 | nll=0.9533 | 55.9 eps/s
+[step   9200/30000] lr=4.19e-04 | nll=0.9423 | 95.3 eps/s
+[step   9300/30000] lr=4.18e-04 | nll=0.9177 | 95.7 eps/s
+[step   9400/30000] lr=4.16e-04 | nll=0.9309 | 93.0 eps/s
+[step   9500/30000] lr=4.13e-04 | nll=0.9282 | 93.7 eps/s
+[step   9600/30000] lr=4.11e-04 | nll=0.9380 | 93.8 eps/s
+[step   9700/30000] lr=4.09e-04 | nll=0.9359 | 89.2 eps/s
+[step   9800/30000] lr=4.07e-04 | nll=0.9428 | 99.3 eps/s
+[step   9900/30000] lr=4.05e-04 | nll=0.9306 | 96.5 eps/s
+[step  10000/30000] lr=4.03e-04 | nll=0.9413 | 97.3 eps/s
+[step  10100/30000] lr=4.01e-04 | nll=0.9467 | 92.5 eps/s
+[step  10200/30000] lr=3.99e-04 | nll=0.9251 | 90.4 eps/s
+[step  10300/30000] lr=3.97e-04 | nll=0.9328 | 93.3 eps/s
+[step  10400/30000] lr=3.95e-04 | nll=0.9028 | 91.4 eps/s
+[step  10500/30000] lr=3.92e-04 | nll=0.9229 | 88.5 eps/s
+  [VAL step 10500] val_nll=0.9111 | val_mae=0.5159 | val_cov90=0.9157 | val_winkler90=2.8849 | val_crps=0.3689
+[step  10600/30000] lr=3.90e-04 | nll=0.9297 | 55.0 eps/s
+[step  10700/30000] lr=3.88e-04 | nll=0.9359 | 91.4 eps/s
+[step  10800/30000] lr=3.86e-04 | nll=0.9222 | 93.9 eps/s
+[step  10900/30000] lr=3.84e-04 | nll=0.9337 | 95.1 eps/s
+[step  11000/30000] lr=3.81e-04 | nll=0.8965 | 94.0 eps/s
+[step  11100/30000] lr=3.79e-04 | nll=0.9106 | 90.6 eps/s
+[step  11200/30000] lr=3.77e-04 | nll=0.9261 | 94.0 eps/s
+[step  11300/30000] lr=3.74e-04 | nll=0.9306 | 93.4 eps/s
+[step  11400/30000] lr=3.72e-04 | nll=0.9212 | 95.3 eps/s
+[step  11500/30000] lr=3.70e-04 | nll=0.9192 | 97.1 eps/s
+[step  11600/30000] lr=3.67e-04 | nll=0.9157 | 95.2 eps/s
+[step  11700/30000] lr=3.65e-04 | nll=0.9216 | 92.4 eps/s
+[step  11800/30000] lr=3.63e-04 | nll=0.9286 | 93.4 eps/s
+[step  11900/30000] lr=3.60e-04 | nll=0.9129 | 92.7 eps/s
+[step  12000/30000] lr=3.58e-04 | nll=0.9268 | 88.0 eps/s
+  [VAL step 12000] val_nll=0.9126 | val_mae=0.5230 | val_cov90=0.9042 | val_winkler90=2.9076 | val_crps=0.3703
+[step  12100/30000] lr=3.56e-04 | nll=0.9245 | 57.0 eps/s
+[step  12200/30000] lr=3.53e-04 | nll=0.9345 | 95.5 eps/s
+[step  12300/30000] lr=3.51e-04 | nll=0.8873 | 90.7 eps/s
+[step  12400/30000] lr=3.48e-04 | nll=0.9109 | 94.5 eps/s
+[step  12500/30000] lr=3.46e-04 | nll=0.9094 | 91.2 eps/s
+[step  12600/30000] lr=3.43e-04 | nll=0.8996 | 91.2 eps/s
+[step  12700/30000] lr=3.41e-04 | nll=0.9164 | 91.7 eps/s
+[step  12800/30000] lr=3.38e-04 | nll=0.9101 | 97.7 eps/s
+[step  12900/30000] lr=3.36e-04 | nll=0.9075 | 98.2 eps/s
+[step  13000/30000] lr=3.33e-04 | nll=0.9035 | 93.1 eps/s
+[step  13100/30000] lr=3.31e-04 | nll=0.8989 | 93.4 eps/s
+[step  13200/30000] lr=3.28e-04 | nll=0.9108 | 96.0 eps/s
+[step  13300/30000] lr=3.26e-04 | nll=0.8992 | 92.9 eps/s
+[step  13400/30000] lr=3.23e-04 | nll=0.8970 | 93.9 eps/s
+[step  13500/30000] lr=3.21e-04 | nll=0.8956 | 131.0 eps/s
+  [VAL step 13500] val_nll=0.8930 | val_mae=0.5125 | val_cov90=0.8922 | val_winkler90=2.8563 | val_crps=0.3651
+[step  13600/30000] lr=3.18e-04 | nll=0.9272 | 68.7 eps/s
+[step  13700/30000] lr=3.16e-04 | nll=0.9104 | 94.8 eps/s
+[step  13800/30000] lr=3.13e-04 | nll=0.9016 | 95.7 eps/s
+[step  13900/30000] lr=3.11e-04 | nll=0.9174 | 96.1 eps/s
+[step  14000/30000] lr=3.08e-04 | nll=0.9156 | 93.3 eps/s
+[step  14100/30000] lr=3.05e-04 | nll=0.9218 | 97.7 eps/s
+[step  14200/30000] lr=3.03e-04 | nll=0.9106 | 95.8 eps/s
+[step  14300/30000] lr=3.00e-04 | nll=0.9252 | 94.5 eps/s
+[step  14400/30000] lr=2.98e-04 | nll=0.9003 | 90.3 eps/s
+[step  14500/30000] lr=2.95e-04 | nll=0.9179 | 95.7 eps/s
+[step  14600/30000] lr=2.93e-04 | nll=0.9176 | 92.8 eps/s
+[step  14700/30000] lr=2.90e-04 | nll=0.9170 | 93.8 eps/s
+[step  14800/30000] lr=2.87e-04 | nll=0.8862 | 94.4 eps/s
+[step  14900/30000] lr=2.85e-04 | nll=0.8918 | 91.6 eps/s
+[step  15000/30000] lr=2.82e-04 | nll=0.9008 | 94.9 eps/s
+  [VAL step 15000] val_nll=0.8930 | val_mae=0.5102 | val_cov90=0.8976 | val_winkler90=2.8430 | val_crps=0.3651
+[step  15100/30000] lr=2.80e-04 | nll=0.9162 | 52.2 eps/s
+[step  15200/30000] lr=2.77e-04 | nll=0.9088 | 92.4 eps/s
+[step  15300/30000] lr=2.74e-04 | nll=0.9114 | 95.9 eps/s
+[step  15400/30000] lr=2.72e-04 | nll=0.9105 | 92.7 eps/s
+[step  15500/30000] lr=2.69e-04 | nll=0.9032 | 91.9 eps/s
+[step  15600/30000] lr=2.66e-04 | nll=0.9005 | 91.5 eps/s
+[step  15700/30000] lr=2.64e-04 | nll=0.8923 | 91.0 eps/s
+[step  15800/30000] lr=2.61e-04 | nll=0.8952 | 90.4 eps/s
+[step  15900/30000] lr=2.59e-04 | nll=0.8944 | 85.3 eps/s
+[step  16000/30000] lr=2.56e-04 | nll=0.8936 | 93.7 eps/s
+[step  16100/30000] lr=2.53e-04 | nll=0.9070 | 91.2 eps/s
+[step  16200/30000] lr=2.51e-04 | nll=0.9022 | 95.5 eps/s
+[step  16300/30000] lr=2.48e-04 | nll=0.8922 | 95.3 eps/s
+[step  16400/30000] lr=2.46e-04 | nll=0.8954 | 95.9 eps/s
+[step  16500/30000] lr=2.43e-04 | nll=0.8940 | 93.5 eps/s
+  [VAL step 16500] val_nll=0.8809 | val_mae=0.5066 | val_cov90=0.9045 | val_winkler90=2.8220 | val_crps=0.3621
+[step  16600/30000] lr=2.40e-04 | nll=0.9136 | 54.7 eps/s
+[step  16700/30000] lr=2.38e-04 | nll=0.8923 | 93.9 eps/s
+[step  16800/30000] lr=2.35e-04 | nll=0.9093 | 94.8 eps/s
+[step  16900/30000] lr=2.32e-04 | nll=0.8951 | 91.7 eps/s
+[step  17000/30000] lr=2.30e-04 | nll=0.8897 | 94.1 eps/s
+[step  17100/30000] lr=2.27e-04 | nll=0.8749 | 93.2 eps/s
+[step  17200/30000] lr=2.25e-04 | nll=0.9035 | 89.2 eps/s
+[step  17300/30000] lr=2.22e-04 | nll=0.8890 | 87.4 eps/s
+[step  17400/30000] lr=2.20e-04 | nll=0.8966 | 97.4 eps/s
+[step  17500/30000] lr=2.17e-04 | nll=0.8945 | 97.7 eps/s
+[step  17600/30000] lr=2.14e-04 | nll=0.8765 | 96.8 eps/s
+[step  17700/30000] lr=2.12e-04 | nll=0.8941 | 95.6 eps/s
+[step  17800/30000] lr=2.09e-04 | nll=0.8854 | 92.1 eps/s
+[step  17900/30000] lr=2.07e-04 | nll=0.8816 | 93.7 eps/s
+[step  18000/30000] lr=2.04e-04 | nll=0.8812 | 94.2 eps/s
+  [VAL step 18000] val_nll=0.8709 | val_mae=0.5021 | val_cov90=0.8977 | val_winkler90=2.7889 | val_crps=0.3592
+[step  18100/30000] lr=2.02e-04 | nll=0.8879 | 54.1 eps/s
+[step  18200/30000] lr=1.99e-04 | nll=0.8975 | 98.3 eps/s
+[step  18300/30000] lr=1.97e-04 | nll=0.8914 | 92.9 eps/s
+[step  18400/30000] lr=1.94e-04 | nll=0.9078 | 93.8 eps/s
+[step  18500/30000] lr=1.92e-04 | nll=0.8984 | 92.6 eps/s
+[step  18600/30000] lr=1.89e-04 | nll=0.8999 | 92.6 eps/s
+[step  18700/30000] lr=1.87e-04 | nll=0.8921 | 97.3 eps/s
+[step  18800/30000] lr=1.84e-04 | nll=0.8999 | 117.0 eps/s
+[step  18900/30000] lr=1.82e-04 | nll=0.8914 | 143.3 eps/s
+[step  19000/30000] lr=1.79e-04 | nll=0.8707 | 121.4 eps/s
+[step  19100/30000] lr=1.77e-04 | nll=0.8728 | 128.2 eps/s
+[step  19200/30000] lr=1.74e-04 | nll=0.8788 | 124.7 eps/s
+[step  19300/30000] lr=1.72e-04 | nll=0.8918 | 122.3 eps/s
+[step  19400/30000] lr=1.70e-04 | nll=0.8714 | 126.0 eps/s
+[step  19500/30000] lr=1.67e-04 | nll=0.8755 | 124.1 eps/s
+  [VAL step 19500] val_nll=0.8646 | val_mae=0.5009 | val_cov90=0.9067 | val_winkler90=2.7799 | val_crps=0.3577
+[step  19600/30000] lr=1.65e-04 | nll=0.8836 | 77.5 eps/s
+[step  19700/30000] lr=1.62e-04 | nll=0.8713 | 122.0 eps/s
+[step  19800/30000] lr=1.60e-04 | nll=0.8872 | 120.9 eps/s
+[step  19900/30000] lr=1.58e-04 | nll=0.8614 | 119.7 eps/s
+[step  20000/30000] lr=1.55e-04 | nll=0.8897 | 125.5 eps/s
+[step  20100/30000] lr=1.53e-04 | nll=0.8671 | 122.9 eps/s
+[step  20200/30000] lr=1.51e-04 | nll=0.8728 | 130.7 eps/s
+[step  20300/30000] lr=1.48e-04 | nll=0.8800 | 130.6 eps/s
+[step  20400/30000] lr=1.46e-04 | nll=0.8828 | 125.4 eps/s
+[step  20500/30000] lr=1.44e-04 | nll=0.8703 | 130.3 eps/s
+[step  20600/30000] lr=1.41e-04 | nll=0.8820 | 131.4 eps/s
+[step  20700/30000] lr=1.39e-04 | nll=0.8643 | 132.3 eps/s
+[step  20800/30000] lr=1.37e-04 | nll=0.8809 | 131.1 eps/s
+[step  20900/30000] lr=1.35e-04 | nll=0.8778 | 134.4 eps/s
+[step  21000/30000] lr=1.33e-04 | nll=0.8867 | 129.0 eps/s
+  [VAL step 21000] val_nll=0.8640 | val_mae=0.5017 | val_cov90=0.9107 | val_winkler90=2.7817 | val_crps=0.3576
+[step  21100/30000] lr=1.30e-04 | nll=0.8650 | 76.3 eps/s
+[step  21200/30000] lr=1.28e-04 | nll=0.8832 | 130.3 eps/s
+[step  21300/30000] lr=1.26e-04 | nll=0.8810 | 125.0 eps/s
+[step  21400/30000] lr=1.24e-04 | nll=0.8813 | 130.0 eps/s
+[step  21500/30000] lr=1.22e-04 | nll=0.8766 | 128.4 eps/s
+[step  21600/30000] lr=1.20e-04 | nll=0.8851 | 137.4 eps/s
+[step  21700/30000] lr=1.18e-04 | nll=0.8748 | 133.8 eps/s
+[step  21800/30000] lr=1.16e-04 | nll=0.8633 | 121.7 eps/s
+[step  21900/30000] lr=1.14e-04 | nll=0.8523 | 120.9 eps/s
+[step  22000/30000] lr=1.12e-04 | nll=0.8718 | 122.1 eps/s
+[step  22100/30000] lr=1.10e-04 | nll=0.8937 | 123.0 eps/s
+[step  22200/30000] lr=1.08e-04 | nll=0.8621 | 125.3 eps/s
+[step  22300/30000] lr=1.06e-04 | nll=0.8666 | 141.4 eps/s
+[step  22400/30000] lr=1.04e-04 | nll=0.8735 | 142.2 eps/s
+[step  22500/30000] lr=1.02e-04 | nll=0.8724 | 147.9 eps/s
+  [VAL step 22500] val_nll=0.8567 | val_mae=0.5010 | val_cov90=0.9040 | val_winkler90=2.7683 | val_crps=0.3562
+[step  22600/30000] lr=9.97e-05 | nll=0.8851 | 84.3 eps/s
+[step  22700/30000] lr=9.78e-05 | nll=0.8711 | 123.1 eps/s
+[step  22800/30000] lr=9.60e-05 | nll=0.8769 | 148.6 eps/s
+[step  22900/30000] lr=9.41e-05 | nll=0.8805 | 152.0 eps/s
+[step  23000/30000] lr=9.23e-05 | nll=0.8485 | 141.1 eps/s
+[step  23100/30000] lr=9.05e-05 | nll=0.8831 | 79.4 eps/s
+[step  23200/30000] lr=8.87e-05 | nll=0.8984 | 69.4 eps/s
+[step  23300/30000] lr=8.69e-05 | nll=0.8735 | 70.3 eps/s
+[step  23400/30000] lr=8.51e-05 | nll=0.8733 | 68.8 eps/s
+[step  23500/30000] lr=8.34e-05 | nll=0.8716 | 68.3 eps/s
+[step  23600/30000] lr=8.17e-05 | nll=0.8509 | 68.7 eps/s
+[step  23700/30000] lr=8.00e-05 | nll=0.8695 | 71.0 eps/s
+[step  23800/30000] lr=7.83e-05 | nll=0.8874 | 69.4 eps/s
+[step  23900/30000] lr=7.67e-05 | nll=0.8704 | 70.1 eps/s
+[step  24000/30000] lr=7.51e-05 | nll=0.8802 | 67.1 eps/s
+  [VAL step 24000] val_nll=0.8501 | val_mae=0.4978 | val_cov90=0.8970 | val_winkler90=2.7499 | val_crps=0.3547
+[step  24100/30000] lr=7.35e-05 | nll=0.8617 | 41.1 eps/s
+[step  24200/30000] lr=7.19e-05 | nll=0.8720 | 66.3 eps/s
+[step  24300/30000] lr=7.04e-05 | nll=0.8704 | 68.3 eps/s
+[step  24400/30000] lr=6.88e-05 | nll=0.8472 | 65.6 eps/s
+[step  24500/30000] lr=6.73e-05 | nll=0.8672 | 69.2 eps/s
+[step  24600/30000] lr=6.59e-05 | nll=0.8564 | 68.0 eps/s
+[step  24700/30000] lr=6.44e-05 | nll=0.8601 | 71.4 eps/s
+[step  24800/30000] lr=6.30e-05 | nll=0.8679 | 66.7 eps/s
+[step  24900/30000] lr=6.16e-05 | nll=0.8736 | 67.7 eps/s
+[step  25000/30000] lr=6.02e-05 | nll=0.8536 | 70.3 eps/s
+[step  25100/30000] lr=5.88e-05 | nll=0.8739 | 71.1 eps/s
+[step  25200/30000] lr=5.75e-05 | nll=0.8832 | 66.6 eps/s
+[step  25300/30000] lr=5.62e-05 | nll=0.8615 | 71.5 eps/s
+[step  25400/30000] lr=5.49e-05 | nll=0.8637 | 67.9 eps/s
+[step  25500/30000] lr=5.36e-05 | nll=0.8555 | 68.4 eps/s
+  [VAL step 25500] val_nll=0.8481 | val_mae=0.4968 | val_cov90=0.8855 | val_winkler90=2.7494 | val_crps=0.3540
+[step  25600/30000] lr=5.24e-05 | nll=0.8592 | 39.9 eps/s

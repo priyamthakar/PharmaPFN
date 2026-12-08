@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+data/raw/
+data/shards/
+*.pt
+*.pth
+*.h5
+*predictions.csv.gz
+**/logits.npz
+.env

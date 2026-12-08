@@ -1,0 +1,28 @@
+# Python & test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.benchmarks/
+*.egg-info/
+
+# Local manuscript drafts, cover letters, and working notes (submitted directly to journal)
+Cover_Letter_JCIM.docx
+ReleasePFN_and_FormulationPFN_Manuscript.docx
+unified_paper/ReleasePFN and FormulationPFN.docx
+unified_paper/MANUSCRIPT.md
+MANUSCRIPT_BLUEPRINT.md
+*NEXT_SESSION_HANDOFF.md
+unified_paper/figures/main/GRAPHICAL_ABSTRACT_BIORENDER_GUIDE.md
+PharmaPFN Graphical Abstract.jpeg
+
+# Large binary weights, logits, and raw prediction dumps (hosted in GitHub Release v1.0.0 with SHA256SUMS.txt)
+*.pt
+*predictions.csv.gz
+**/logits.npz
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.tmp
+~$*.docx

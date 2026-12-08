@@ -1,0 +1,10 @@
+task_name,corpus,endpoint,unit,group_definition,total_rows,n_features,missing_fraction,total_studies,eligible_kshot_studies,kshot_folds,unique_query_rows_k10,eligible_al_studies,al_paired_episodes
+liposomedb_size_nm,LiposomeDB v0.2,Particle size,nm,source_doi,2139,24,0.6721,205,18,270,1247,10,30
+liposomedb_pdi,LiposomeDB v0.2,Polydispersity index,unitless,source_doi,1848,24,0.6898,181,17,255,1029,11,33
+liposomedb_zeta_mv,LiposomeDB v0.2,Zeta potential,mV,source_doi,1374,24,0.7384,170,15,225,620,9,27
+liposomedb_ee_pct,LiposomeDB v0.2,Encapsulation efficiency,%,source_doi,888,24,0.7295,160,10,150,258,4,12
+mabvisc_log10_cp_by_source,mAbViscFormDB,Log viscosity,log10(cP),source_family_id,1077,21,0.2812,33,11,165,939,8,24
+lnp_atlas_size_nm,LNP-Atlas-712,Particle size,nm,"paper_doi, fallback to study",712,32,0.0498,52,12,180,440,9,27
+lnp_atlas_pdi,LNP-Atlas-712,Polydispersity index,unitless,"paper_doi, fallback to study",394,32,0.0688,26,9,135,280,7,21
+lnp_atlas_ee_pct,LNP-Atlas-712,Encapsulation efficiency,%,"paper_doi, fallback to study",361,32,0.0561,27,9,135,259,7,21
+lnpdb_luminescence_norm,LNPDB,Normalized luminescence,unitless,Publication_PMID,14302,30,0.033,31,30,450,14289,30,90

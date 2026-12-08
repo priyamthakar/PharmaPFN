@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "manifest_sha256": "6af75507d065e2dea9c700c50bc039c55eaa828b84e21b8d80dffbadeaa5615d",
+  "expected_fold_count": 1965,
+  "models": [
+    {
+      "model": "DummyMedian",
+      "settings": {
+        "n_jobs": 1,
+        "tabicl_batch_size": 2
+      },
+      "sha256": {
+        "DummyMedian.csv": "cbffafd8c807d528adc48a3157b239ceeec7a7e80d704b84a077b1c68aacf1da",
+        "DummyMedian_predictions.csv.gz": "c5a065a5b43d51f9fd620992044ee2c4f092d2ce9efad5093d519fcb1e19e566"
+      }
+    },
+    {
+      "model": "Ridge",
+      "settings": {
+        "n_jobs": 1,
+        "tabicl_batch_size": 2
+      },
+      "sha256": {
+        "Ridge.csv": "c7072541d67cb87652a4fc071ecf0442904fa809d8474adefdbdd536b1a258ee",
+        "Ridge_predictions.csv.gz": "b3ee5b2604ea0ece354a3e30900729ed388426a4be83869b66832593ec52490e"
+      }
+    },
+    {
+      "model": "ResidualRidge",
+      "settings": {
+        "n_jobs": 1,
+        "tabicl_batch_size": 2
+      },
+      "sha256": {
+        "ResidualRidge.csv": "56b413afbd56f8a239665ebd34266192160b91b1d0d7f570211442066756e672",
+        "ResidualRidge_predictions.csv.gz": "7a3caf3680de9fb5f16ff1cf12b1a52ec51d5d405a27b8a0b39ce82f77a1fa4a"
+      }
+    },
+    {
+      "model": "ExtraTrees",
+      "settings": {
+        "n_jobs": 1,
+        "tabicl_batch_size": 2
+      },
+      "sha256": {
+        "ExtraTrees.csv": "ad9386ebe7824e3d28a4f8a9ce3ccb49399670d9c13bd0910e6fc16ce568d2ec",
+        "ExtraTrees_predictions.csv.gz": "f7ae24dbc7c6343f6d34ecb67d1a78a5f96264a90ae686c61b12dc5d66530807"
+      }
+    },
+    {
+      "model": "MLP",
+      "settings": {
+        "n_jobs": 1,
+        "tabicl_batch_size": 2
+      },
+      "sha256": {
+        "MLP.csv": "7191b569b1115b901e225c4c591cb849c500d150b7789b26b9c055b5b093c3c0",
+        "MLP_predictions.csv.gz": "b2c303b7abfbd4e0851b2a424c410a40c6bf7080589ff39265114396d4f0369b"
+      }
+    },
+    {
+      "model": "GP",
+      "settings": {
+        "n_jobs": 1,
+        "tabicl_batch_size": 2
+      },
+      "sha256": {
+        "GP.csv": "0fb3a837e8f1df682848f902b0fcec9bdb1b0a3174ad269cb3d5aab10699dac3",
+        "GP_predictions.csv.gz": "f0694644e8b3b81112dce260bc05358da52dfa8a85a9077a298b37f32ea84bc6"
+      }
+    },
+    {
+      "model": "XGBoost",
+      "settings": {
+        "n_jobs": 1,
+        "tabicl_batch_size": 2
+      },
+      "sha256": {
+        "XGBoost.csv": "dff59858732fc662e5798b52b18e13db95cd951309fe13c45ee72a750f2574be",
+        "XGBoost_predictions.csv.gz": "532bf0f9266350f9d595b0517e817276d7db036a5b2534013b4d218df84e58bc"
+      }
+    },
+    {
+      "model": "LightGBM",
+      "settings": {
+        "n_jobs": 1,
+        "tabicl_batch_size": 2
+      },
+      "sha256": {
+        "LightGBM.csv": "1da4c9ca9c5c25242abecf13d866819b7e615e442a655960ddce37446e931821",
+        "LightGBM_predictions.csv.gz": "049a4fb66a6c936cd2a4549cab041b842a81611aff321bbfc5c7b287b14580f5"
+      }
+    },
+    {
+      "model": "CatBoost",
+      "settings": {
+        "n_jobs": 1,
+        "tabicl_batch_size": 2
+      },
+      "sha256": {
+        "CatBoost.csv": "a8446b82acb6f93158c6bdee5d32bbf39c50a86362667d0156a48d23c93b5764",
+        "CatBoost_predictions.csv.gz": "8730f3ad50cb5052694d524fb5f9176648e4067fc7561a30760e618b18539f59"
+      }
+    },
+    {
+      "model": "ResidualCatBoost",
+      "settings": {
+        "n_jobs": 1,
+        "tabicl_batch_size": 2
+      },
+      "sha256": {
+        "ResidualCatBoost.csv": "35c437de8892ff30e807bf56b49e35ae740209821978f29342ca67bbc5be1774",
+        "ResidualCatBoost_predictions.csv.gz": "029b753e2f25f704ab6e44efe233545a4e8d3843806d991bdd7b00fb9e5f714b"
+      }
+    },
+    {
+      "model": "TabICLv2",
+      "settings": {
+        "n_jobs": 1,
+        "tabicl_batch_size": 2
+      },
+      "sha256": {
+        "TabICLv2.csv": "c13bf765ad97e01d4792cc128bd9953b5b5d88804344ee3a67630b852a0b5914",
+        "TabICLv2_predictions.csv.gz": "91c7e16dd3abb347c6c0c193d5dce962a979e3988f2e67799859b9c578dc03e4"
+      }
+    }
+  ],
+  "completion": [
+    {
+      "model": "DummyMedian",
+      "ok": 1965,
+      "error": 0,
+      "skipped": 0,
+      "fallback": 0,
+      "interval_ok": 0
+    },
+    {
+      "model": "Ridge",
+      "ok": 1965,
+      "error": 0,
+      "skipped": 0,
+      "fallback": 0,
+      "interval_ok": 0
+    },
+    {
+      "model": "ResidualRidge",
+      "ok": 1965,
+      "error": 0,
+      "skipped": 0,
+      "fallback": 0,
+      "interval_ok": 0
+    },
+    {
+      "model": "ExtraTrees",
+      "ok": 1965,
+      "error": 0,
+      "skipped": 0,
+      "fallback": 0,
+      "interval_ok": 0
+    },
+    {
+      "model": "MLP",
+      "ok": 1965,
+      "error": 0,
+      "skipped": 0,
+      "fallback": 0,
+      "interval_ok": 0
+    },
+    {
+      "model": "GP",
+      "ok": 1965,
+      "error": 0,
+      "skipped": 0,
+      "fallback": 0,
+      "interval_ok": 1965
+    },
+    {
+      "model": "XGBoost",
+      "ok": 1965,
+      "error": 0,
+      "skipped": 0,
+      "fallback": 0,
+      "interval_ok": 0
+    },
+    {
+      "model": "LightGBM",
+      "ok": 1965,
+      "error": 0,
+      "skipped": 0,
+      "fallback": 0,
+      "interval_ok": 0
+    },
+    {
+      "model": "CatBoost",
+      "ok": 1965,
+      "error": 0,
+      "skipped": 0,
+      "fallback": 0,
+      "interval_ok": 0
+    },
+    {
+      "model": "ResidualCatBoost",
+      "ok": 1965,
+      "error": 0,
+      "skipped": 0,
+      "fallback": 0,
+      "interval_ok": 0
+    },
+    {
+      "model": "TabICLv2",
+      "ok": 1965,
+      "error": 0,
+      "skipped": 0,
+      "fallback": 0,
+      "interval_ok": 1965
+    }
+  ],
+  "outputs_sha256": {
+    "per_split_metrics.csv": "a7e12f7d34ad21d74cb7efb3a21e1f16385ff1505d9ea5c4cf7dca97f6e70be8",
+    "summary_by_task_k.csv": "497de18db4adb4c93b5b4a3fa9c623118e395485712c3e417be14f8e2ce9faca",
+    "predictions.csv.gz": "5f8eccd24de67341b532b8172a2d6ba35f9adffc038143c3057858214523661e"
+  },
+  "residual_catboost_timing": "Source fit is charged once to the first evaluated K of each episode."
+}

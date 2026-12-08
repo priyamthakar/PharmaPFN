@@ -1,0 +1,18 @@
+{
+  "learner": "pfn",
+  "run_name": "batch_only",
+  "k_max": 10,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "max_source_rows": 256,
+  "min_study_rows": 20,
+  "split_manifest_sha256": "5613c9a4b44aa5fc1d7f9ca34467812c411f16097271001e6082cb237885f210",
+  "checkpoint_sha256": "2e45863a5e465b119da54da4e9b5de7292ab54e906f3ee7f2fa7c7a463e79d14",
+  "script_sha256": "ac8c1db0675e9a1ce41c0b8fd6a0f8ab3a5a13154a0a340d03583056207edf9e",
+  "git_head": null,
+  "n_episodes": 285,
+  "n_steps": 5700
+}

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+data/shards/
+data/raw/
+*.pt
+*.ckpt
+*predictions.csv.gz
+**/logits.npz
+.venv/
+*.egg-info/
+build/
+dist/

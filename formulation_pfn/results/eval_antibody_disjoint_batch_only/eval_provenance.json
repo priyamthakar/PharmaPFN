@@ -1,0 +1,1523 @@
+{
+  "run_name": "batch_only",
+  "split_manifest_sha256": "74810b4e249a19faa9deb55ae01dbfdba06360a04869b4b117e0d9a0aad5acda",
+  "checkpoint_sha256": "2e45863a5e465b119da54da4e9b5de7292ab54e906f3ee7f2fa7c7a463e79d14",
+  "script_sha256": "cbda77d5b8637a4f11aa7485801276cb2af3edfee97cae8d6354e19d754cf5b3",
+  "git_head": null,
+  "device": "cuda",
+  "device_name": "NVIDIA A100-SXM4-80GB",
+  "cpu_threads": 8,
+  "torch_version": "2.15.0+cu132",
+  "mask_target_flag": false,
+  "mask_study_code": false,
+  "folds": [
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0013::seed=42::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0013",
+      "k": 0,
+      "seed": 42,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0013::seed=42::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0013",
+      "k": 1,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0013::seed=42::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0013",
+      "k": 3,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0013::seed=42::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0013",
+      "k": 5,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0013::seed=42::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0013",
+      "k": 10,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0013::seed=43::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0013",
+      "k": 0,
+      "seed": 43,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0013::seed=43::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0013",
+      "k": 1,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0013::seed=43::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0013",
+      "k": 3,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0013::seed=43::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0013",
+      "k": 5,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0013::seed=43::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0013",
+      "k": 10,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0013::seed=44::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0013",
+      "k": 0,
+      "seed": 44,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0013::seed=44::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0013",
+      "k": 1,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0013::seed=44::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0013",
+      "k": 3,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0013::seed=44::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0013",
+      "k": 5,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0013::seed=44::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0013",
+      "k": 10,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0014::seed=42::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0014",
+      "k": 0,
+      "seed": 42,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0014::seed=42::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0014",
+      "k": 1,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0014::seed=42::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0014",
+      "k": 3,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0014::seed=42::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0014",
+      "k": 5,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0014::seed=42::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0014",
+      "k": 10,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0014::seed=43::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0014",
+      "k": 0,
+      "seed": 43,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0014::seed=43::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0014",
+      "k": 1,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0014::seed=43::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0014",
+      "k": 3,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0014::seed=43::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0014",
+      "k": 5,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0014::seed=43::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0014",
+      "k": 10,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0014::seed=44::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0014",
+      "k": 0,
+      "seed": 44,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0014::seed=44::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0014",
+      "k": 1,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0014::seed=44::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0014",
+      "k": 3,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0014::seed=44::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0014",
+      "k": 5,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0014::seed=44::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0014",
+      "k": 10,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0023::seed=42::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0023",
+      "k": 0,
+      "seed": 42,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0023::seed=42::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0023",
+      "k": 1,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0023::seed=42::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0023",
+      "k": 3,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0023::seed=42::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0023",
+      "k": 5,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0023::seed=42::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0023",
+      "k": 10,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0023::seed=43::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0023",
+      "k": 0,
+      "seed": 43,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0023::seed=43::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0023",
+      "k": 1,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0023::seed=43::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0023",
+      "k": 3,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0023::seed=43::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0023",
+      "k": 5,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0023::seed=43::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0023",
+      "k": 10,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0023::seed=44::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0023",
+      "k": 0,
+      "seed": 44,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0023::seed=44::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0023",
+      "k": 1,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0023::seed=44::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0023",
+      "k": 3,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0023::seed=44::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0023",
+      "k": 5,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0023::seed=44::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0023",
+      "k": 10,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0033::seed=42::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0033",
+      "k": 0,
+      "seed": 42,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0033::seed=42::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0033",
+      "k": 1,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0033::seed=42::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0033",
+      "k": 3,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0033::seed=42::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0033",
+      "k": 5,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0033::seed=42::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0033",
+      "k": 10,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0033::seed=43::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0033",
+      "k": 0,
+      "seed": 43,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0033::seed=43::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0033",
+      "k": 1,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0033::seed=43::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0033",
+      "k": 3,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0033::seed=43::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0033",
+      "k": 5,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0033::seed=43::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0033",
+      "k": 10,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0033::seed=44::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0033",
+      "k": 0,
+      "seed": 44,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0033::seed=44::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0033",
+      "k": 1,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0033::seed=44::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0033",
+      "k": 3,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0033::seed=44::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0033",
+      "k": 5,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0033::seed=44::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0033",
+      "k": 10,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0034::seed=42::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0034",
+      "k": 0,
+      "seed": 42,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0034::seed=42::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0034",
+      "k": 1,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0034::seed=42::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0034",
+      "k": 3,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0034::seed=42::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0034",
+      "k": 5,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0034::seed=42::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0034",
+      "k": 10,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0034::seed=43::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0034",
+      "k": 0,
+      "seed": 43,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0034::seed=43::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0034",
+      "k": 1,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0034::seed=43::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0034",
+      "k": 3,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0034::seed=43::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0034",
+      "k": 5,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0034::seed=43::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0034",
+      "k": 10,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0034::seed=44::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0034",
+      "k": 0,
+      "seed": 44,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0034::seed=44::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0034",
+      "k": 1,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0034::seed=44::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0034",
+      "k": 3,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0034::seed=44::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0034",
+      "k": 5,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0034::seed=44::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0034",
+      "k": 10,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0035::seed=42::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0035",
+      "k": 0,
+      "seed": 42,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0035::seed=42::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0035",
+      "k": 1,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0035::seed=42::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0035",
+      "k": 3,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0035::seed=42::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0035",
+      "k": 5,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0035::seed=42::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0035",
+      "k": 10,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0035::seed=43::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0035",
+      "k": 0,
+      "seed": 43,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0035::seed=43::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0035",
+      "k": 1,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0035::seed=43::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0035",
+      "k": 3,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0035::seed=43::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0035",
+      "k": 5,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0035::seed=43::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0035",
+      "k": 10,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0035::seed=44::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0035",
+      "k": 0,
+      "seed": 44,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0035::seed=44::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0035",
+      "k": 1,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0035::seed=44::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0035",
+      "k": 3,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0035::seed=44::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0035",
+      "k": 5,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0035::seed=44::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0035",
+      "k": 10,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0042::seed=42::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0042",
+      "k": 0,
+      "seed": 42,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0042::seed=42::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0042",
+      "k": 1,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0042::seed=42::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0042",
+      "k": 3,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0042::seed=42::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0042",
+      "k": 5,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0042::seed=42::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0042",
+      "k": 10,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0042::seed=43::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0042",
+      "k": 0,
+      "seed": 43,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0042::seed=43::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0042",
+      "k": 1,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0042::seed=43::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0042",
+      "k": 3,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0042::seed=43::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0042",
+      "k": 5,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0042::seed=43::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0042",
+      "k": 10,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0042::seed=44::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0042",
+      "k": 0,
+      "seed": 44,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0042::seed=44::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0042",
+      "k": 1,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0042::seed=44::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0042",
+      "k": 3,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0042::seed=44::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0042",
+      "k": 5,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0042::seed=44::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0042",
+      "k": 10,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0043::seed=42::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0043",
+      "k": 0,
+      "seed": 42,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0043::seed=42::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0043",
+      "k": 1,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0043::seed=42::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0043",
+      "k": 3,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0043::seed=42::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0043",
+      "k": 5,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0043::seed=42::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0043",
+      "k": 10,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0043::seed=43::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0043",
+      "k": 0,
+      "seed": 43,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0043::seed=43::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0043",
+      "k": 1,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0043::seed=43::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0043",
+      "k": 3,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0043::seed=43::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0043",
+      "k": 5,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0043::seed=43::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0043",
+      "k": 10,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0043::seed=44::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0043",
+      "k": 0,
+      "seed": 44,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0043::seed=44::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0043",
+      "k": 1,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0043::seed=44::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0043",
+      "k": 3,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0043::seed=44::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0043",
+      "k": 5,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0043::seed=44::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0043",
+      "k": 10,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0044::seed=42::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0044",
+      "k": 0,
+      "seed": 42,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0044::seed=42::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0044",
+      "k": 1,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0044::seed=42::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0044",
+      "k": 3,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0044::seed=42::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0044",
+      "k": 5,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0044::seed=42::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0044",
+      "k": 10,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0044::seed=43::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0044",
+      "k": 0,
+      "seed": 43,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0044::seed=43::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0044",
+      "k": 1,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0044::seed=43::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0044",
+      "k": 3,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0044::seed=43::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0044",
+      "k": 5,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0044::seed=43::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0044",
+      "k": 10,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0044::seed=44::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0044",
+      "k": 0,
+      "seed": 44,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0044::seed=44::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0044",
+      "k": 1,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0044::seed=44::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0044",
+      "k": 3,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0044::seed=44::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0044",
+      "k": 5,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0044::seed=44::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0044",
+      "k": 10,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0045::seed=42::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0045",
+      "k": 0,
+      "seed": 42,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0045::seed=42::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0045",
+      "k": 1,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0045::seed=42::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0045",
+      "k": 3,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0045::seed=42::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0045",
+      "k": 5,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0045::seed=42::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0045",
+      "k": 10,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0045::seed=43::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0045",
+      "k": 0,
+      "seed": 43,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0045::seed=43::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0045",
+      "k": 1,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0045::seed=43::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0045",
+      "k": 3,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0045::seed=43::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0045",
+      "k": 5,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0045::seed=43::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0045",
+      "k": 10,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0045::seed=44::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0045",
+      "k": 0,
+      "seed": 44,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0045::seed=44::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0045",
+      "k": 1,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0045::seed=44::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0045",
+      "k": 3,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0045::seed=44::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0045",
+      "k": 5,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0045::seed=44::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0045",
+      "k": 10,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0046::seed=42::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0046",
+      "k": 0,
+      "seed": 42,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0046::seed=42::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0046",
+      "k": 1,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0046::seed=42::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0046",
+      "k": 3,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0046::seed=42::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0046",
+      "k": 5,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0046::seed=42::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0046",
+      "k": 10,
+      "seed": 42,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0046::seed=43::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0046",
+      "k": 0,
+      "seed": 43,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0046::seed=43::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0046",
+      "k": 1,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0046::seed=43::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0046",
+      "k": 3,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0046::seed=43::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0046",
+      "k": 5,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0046::seed=43::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0046",
+      "k": 10,
+      "seed": 43,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0046::seed=44::k=0",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0046",
+      "k": 0,
+      "seed": 44,
+      "eval_regime": "unseen_antibody_zero_shot",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0046::seed=44::k=1",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0046",
+      "k": 1,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0046::seed=44::k=3",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0046",
+      "k": 3,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0046::seed=44::k=5",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0046",
+      "k": 5,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    },
+    {
+      "fold": "mabvisc_log10_cp_by_source::study=SF_S0046::seed=44::k=10",
+      "task_name": "mabvisc_log10_cp_by_source",
+      "target_study": "SF_S0046",
+      "k": 10,
+      "seed": 44,
+      "eval_regime": "target_antibody_adaptation",
+      "status": "ok"
+    }
+  ],
+  "artifacts": {
+    "predictions.csv.gz": "a0b401dc954f84fa5d536a6f3fd4b6f68472e1a9f9fbec90c423e003338bef0c"
+  },
+  "expected_folds": 165,
+  "actual_folds": 165,
+  "ok": 165,
+  "error": 0,
+  "skipped": 0,
+  "finite_metric_counts": {
+    "spearman_rho": 135,
+    "mae": 165,
+    "rmse": 165,
+    "r2": 165,
+    "coverage_90": 165,
+    "interval_width_90": 165,
+    "winkler_90": 165,
+    "crps": 165,
+    "nll": 165,
+    "mae_dedup": 165,
+    "spearman_dedup": 135,
+    "mae_dedup_full_ctx": 165,
+    "spearman_dedup_full_ctx": 135
+  }
+}

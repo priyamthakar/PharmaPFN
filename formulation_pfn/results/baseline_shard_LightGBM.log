@@ -1,0 +1,3 @@
+[RUN] LightGBM: no reusable shard ([Errno 2] No such file or directory: 'results/eval_baselines_shards/LightGBM.json')
+   model   ok  error  skipped  fallback  interval_ok
+LightGBM 1965      0        0         0            0

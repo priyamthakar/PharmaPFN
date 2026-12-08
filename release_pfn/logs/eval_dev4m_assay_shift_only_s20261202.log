@@ -1,0 +1,3 @@
+Wrote 3616 curve predictions to results/release_pfn/release_pfn_4m_assay_shift_only_s20261202_final_predictions.csv
+Wrote 32048 pointwise predictions to results/release_pfn/release_pfn_4m_assay_shift_only_s20261202_final_pointwise.csv.gz
+Evaluated 1808 splits for release_pfn_4m_assay_shift_only_s20261202_final in 54.74s (0.0303s/split)

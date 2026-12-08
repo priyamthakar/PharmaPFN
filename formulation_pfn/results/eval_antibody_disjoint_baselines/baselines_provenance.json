@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "manifest_sha256": "74810b4e249a19faa9deb55ae01dbfdba06360a04869b4b117e0d9a0aad5acda",
+  "expected_fold_count": 165,
+  "models": [
+    {
+      "model": "DummyMedian",
+      "settings": {
+        "n_jobs": 1,
+        "tabicl_batch_size": 2
+      },
+      "sha256": {
+        "DummyMedian.csv": "51735f1502cbf5b242ada6686f195553d89e31c25d432e71319ef83bb3793d48",
+        "DummyMedian_predictions.csv.gz": "ea0e0a4398fa2284a18ecbf5bb9182c020c9aa3477d99ef38fe5c76993ec26ca"
+      }
+    },
+    {
+      "model": "ResidualRidge",
+      "settings": {
+        "n_jobs": 1,
+        "tabicl_batch_size": 2
+      },
+      "sha256": {
+        "ResidualRidge.csv": "86852eaa02790ace85142ce76fbb183bf8a5127d346f56c5331a50600b110fb5",
+        "ResidualRidge_predictions.csv.gz": "54ea6d74bcdb44c3680bf8631b3ac56858bfc5ad58437c5e908b0d80447db038"
+      }
+    },
+    {
+      "model": "CatBoost",
+      "settings": {
+        "n_jobs": 1,
+        "tabicl_batch_size": 2
+      },
+      "sha256": {
+        "CatBoost.csv": "47a235a421c72c3eda3f6163461c3c4595ff3e5e74f42ddae453b41366be0481",
+        "CatBoost_predictions.csv.gz": "90ad31263190e7e6d16d74fe68d863a5e072ca398a820072ef88bb935388a745"
+      }
+    },
+    {
+      "model": "ResidualCatBoost",
+      "settings": {
+        "n_jobs": 1,
+        "tabicl_batch_size": 2
+      },
+      "sha256": {
+        "ResidualCatBoost.csv": "363757b7e971223587398cf30f3e64d68099a6e2177ce2a44ea4677a8348a49e",
+        "ResidualCatBoost_predictions.csv.gz": "d46e043f662cd9ca0d5ec2b22b1ada848a89662f519f82322db7b5c336ad1ede"
+      }
+    },
+    {
+      "model": "TabICLv2",
+      "settings": {
+        "n_jobs": 1,
+        "tabicl_batch_size": 2
+      },
+      "sha256": {
+        "TabICLv2.csv": "cf0e42db869fbf4923a810b742f2e90981daf1241cf833c3737f9bf3b1897618",
+        "TabICLv2_predictions.csv.gz": "f7d97b2d49dccf26ba077d6dd6eb9d9d7f754d123f99a1569a25487012920707"
+      }
+    }
+  ],
+  "completion": [
+    {
+      "model": "DummyMedian",
+      "ok": 165,
+      "error": 0,
+      "skipped": 0,
+      "fallback": 0,
+      "interval_ok": 0
+    },
+    {
+      "model": "ResidualRidge",
+      "ok": 165,
+      "error": 0,
+      "skipped": 0,
+      "fallback": 0,
+      "interval_ok": 0
+    },
+    {
+      "model": "CatBoost",
+      "ok": 165,
+      "error": 0,
+      "skipped": 0,
+      "fallback": 0,
+      "interval_ok": 0
+    },
+    {
+      "model": "ResidualCatBoost",
+      "ok": 165,
+      "error": 0,
+      "skipped": 0,
+      "fallback": 0,
+      "interval_ok": 0
+    },
+    {
+      "model": "TabICLv2",
+      "ok": 165,
+      "error": 0,
+      "skipped": 0,
+      "fallback": 0,
+      "interval_ok": 165
+    }
+  ],
+  "outputs_sha256": {
+    "per_split_metrics.csv": "a20d79203d0feeff72af5d017e6b873adaf941ca80d2524a67b3245bde02cecc",
+    "summary_by_task_k.csv": "eb69011b1dfdf631e5704676ccf9061ee872c2097fa52af6b8915da4fe4ff64a",
+    "predictions.csv.gz": "1396584de2ff8927a9b75b2d83c1feb1d95fedecfb0d60ea06e42e2f34feffa7"
+  },
+  "residual_catboost_timing": "Source fit is charged once to the first evaluated K of each episode."
+}

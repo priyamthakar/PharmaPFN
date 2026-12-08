@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "manifest_sha256": "d114424e2fd78f4ecba85ff95c4d18fd0bf3b4d85e3666539d99a94bfce9f081",
+  "expected_fold_count": 1965,
+  "models": [
+    {
+      "model": "ResidualCatBoost",
+      "settings": {
+        "n_jobs": 4,
+        "tabicl_batch_size": 2
+      },
+      "sha256": {
+        "ResidualCatBoost.csv": "30721907264cf5fa632849825166d9a9c83ba519f9f842328d3f03b6c9ef91e9",
+        "ResidualCatBoost_predictions.csv.gz": "9a82e52f5ac1b232aff6aa069cf4a5645e7f69791f2de18e97c53dec2b1421c4"
+      }
+    },
+    {
+      "model": "TabICLv2",
+      "settings": {
+        "n_jobs": 4,
+        "tabicl_batch_size": 2
+      },
+      "sha256": {
+        "TabICLv2.csv": "752a9616526557d8fb98815c80049fa19fab0906283352178e84ff7be858407f",
+        "TabICLv2_predictions.csv.gz": "9c0ad37486f13db992ffb8da3e740f17a442e86504b5641ce60ea26a4a8ab38c"
+      }
+    }
+  ],
+  "completion": [
+    {
+      "model": "ResidualCatBoost",
+      "ok": 1965,
+      "error": 0,
+      "skipped": 0,
+      "fallback": 0,
+      "interval_ok": 0
+    },
+    {
+      "model": "TabICLv2",
+      "ok": 1965,
+      "error": 0,
+      "skipped": 0,
+      "fallback": 0,
+      "interval_ok": 1965
+    }
+  ],
+  "outputs_sha256": {
+    "per_split_metrics.csv": "a5ece2bd2626961f6a258f0e9c26ce7b5167401dce4f4b6390bc6f60d62e5ff6",
+    "summary_by_task_k.csv": "dfcb19c6abdf57c4290089671524e91b026d06a888cfefa9f15017c6cb187b7a",
+    "predictions.csv.gz": "41efe995b7f126a71e69156c22940dc985906324c14cb77fb6efc9d592cee684"
+  },
+  "residual_catboost_timing": "Source fit is charged once to the first evaluated K of each episode."
+}

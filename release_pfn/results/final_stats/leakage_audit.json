@@ -1,0 +1,26 @@
+{
+  "lai_bannigan_lodgo": {
+    "n_splits": 899,
+    "curve_id_overlap_count": 0,
+    "lodgo_group_id_overlap_count": 0,
+    "static_hash_collision_count": 0,
+    "unique_static_hash_collision_pairs": 0,
+    "valid": true
+  },
+  "lai_bannigan_lofo": {
+    "n_splits": 899,
+    "curve_id_overlap_count": 0,
+    "lodgo_group_id_overlap_count": 0,
+    "static_hash_collision_count": 30,
+    "unique_static_hash_collision_pairs": 6,
+    "valid": true
+  },
+  "microsphere_lit_ext": {
+    "n_splits": 10,
+    "curve_id_overlap_count": 0,
+    "lodgo_group_id_overlap_count": 0,
+    "static_hash_collision_count": 0,
+    "unique_static_hash_collision_pairs": 0,
+    "valid": true
+  }
+}

@@ -1,0 +1,1 @@
+regime,k_early,curve_variant,model_family,training_signature,training_seed,checkpoint_step,metric,n_eligible_curves,n_eligible_groups,generic,kinetics_only,assay_shift_only,full,contrast,estimate,ci95_low,ci95_high,wilcoxon_statistic,wilcoxon_pvalue

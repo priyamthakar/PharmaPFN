@@ -1,0 +1,12 @@
+{
+  "locked_S": 22000,
+  "seed": 20261202,
+  "prefetch_workers": 8,
+  "measured_median_sec_per_step": 0.301569,
+  "measured_conservative_sec_per_step": 0.351793,
+  "measured_eval_sec_per_split": 0.0839,
+  "estimated_4arm_train_hours_median": 7.37,
+  "estimated_4arm_train_hours_conservative": 8.60,
+  "estimated_eval_and_sensitivities_hours": 0.60,
+  "total_budget_hours": 9.5
+}

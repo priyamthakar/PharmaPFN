@@ -1,0 +1,12 @@
+{
+  "hostname": "qualia-sandbox",
+  "python": "3.12.15",
+  "torch": "2.15.0+cu132",
+  "cuda": "13.2",
+  "cudnn": 92600,
+  "bf16_supported": true,
+  "gpu": "NVIDIA A100-SXM4-80GB, 81920 MiB, 580.178.04",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "pandas": "3.1.2"
+}

@@ -1,0 +1,6 @@
+[RUN] TabICLv2: no reusable shard ([Errno 2] No such file or directory: 'results/eval_baselines_shards/TabICLv2.json')
+Checkpoint 'tabicl-regressor-v2-20260212.ckpt' not cached.
+ Downloading from Hugging Face Hub (jingang/TabICL).
+
+   model   ok  error  skipped  fallback  interval_ok
+TabICLv2 1965      0        0         0         1965

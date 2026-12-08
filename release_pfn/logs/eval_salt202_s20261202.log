@@ -1,0 +1,2 @@
+Wrote 3616 curve predictions to results/salt_sensitivity/release_pfn_4m_full_s20261202_salt202_predictions.csv
+Evaluated 1808 splits for release_pfn_4m_full_s20261202_salt202 in 54.45s (0.0301s/split)

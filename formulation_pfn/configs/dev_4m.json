@@ -1,0 +1,33 @@
+{
+  "name": "dev_4m",
+  "model": {
+    "d_model": 192,
+    "num_layers": 8,
+    "num_heads": 6,
+    "d_ff": 512,
+    "num_bins": 100,
+    "dropout": 0.0,
+    "head_version": "full_support_half_normal_v2"
+  },
+  "prior": {
+    "max_features": 32,
+    "min_features": 6,
+    "n_src_min": 80,
+    "n_src_max": 224,
+    "n_test": 64,
+    "ctx_size_buckets": [128, 192, 256, 320],
+    "ctx_size_probs": [0.25, 0.25, 0.30, 0.20],
+    "k_target_choices": [0, 1, 2, 3, 5, 10, 20],
+    "k_target_probs": [0.20, 0.12, 0.12, 0.18, 0.16, 0.14, 0.08]
+  },
+  "training": {
+    "num_steps": 30000,
+    "batch_size": 32,
+    "grad_accum": 1,
+    "lr": 0.0005,
+    "weight_decay": 0.01,
+    "warmup_steps": 1500,
+    "eval_every": 1500,
+    "save_every": 5000
+  }
+}

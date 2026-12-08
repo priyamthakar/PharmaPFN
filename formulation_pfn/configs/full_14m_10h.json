@@ -1,0 +1,33 @@
+{
+  "name": "full_14m_10h",
+  "model": {
+    "d_model": 256,
+    "num_layers": 12,
+    "num_heads": 8,
+    "d_ff": 1024,
+    "num_bins": 100,
+    "dropout": 0.0,
+    "head_version": "full_support_half_normal_v2"
+  },
+  "prior": {
+    "max_features": 32,
+    "min_features": 6,
+    "n_src_min": 96,
+    "n_src_max": 320,
+    "n_test": 64,
+    "ctx_size_buckets": [128, 192, 256, 320],
+    "ctx_size_probs": [0.25, 0.25, 0.30, 0.20],
+    "k_target_choices": [0, 1, 2, 3, 5, 10, 20],
+    "k_target_probs": [0.20, 0.12, 0.12, 0.18, 0.16, 0.14, 0.08]
+  },
+  "training": {
+    "num_steps": 100000,
+    "batch_size": 32,
+    "grad_accum": 1,
+    "lr": 0.0004,
+    "weight_decay": 0.01,
+    "warmup_steps": 3000,
+    "eval_every": 2500,
+    "save_every": 10000
+  }
+}

@@ -1,0 +1,81 @@
+label,k_early,target_group_id,target_curve_id,n_points,mae,f2_all,cov90,crps
+pfn_generic,0,10.1002/smll.202503470,"[""10.1002/smll.202503470"",""HEP/CSMP-islets"",["""","""",""""]]",3,0.2890183025350173,26.18654167858307,1.0,0.1519752591848373
+pfn_generic,1,10.1002/smll.202503470,"[""10.1002/smll.202503470"",""HEP/CSMP-islets"",["""","""",""""]]",2,0.2700316347181797,27.76372712663627,0.0,0.1887353137135505
+pfn_generic,0,10.1073/pnas.2219756120,"[""10.1073/pnas.2219756120"",""Forskolin-loaded fibrin-PLGA-sintered microsphere scaffold"",[""1× PBS (phosphate-buffed saline)"","""",""37""]]",3,0.6100586851437887,10.439900171034935,0.0,0.5501346091429392
+pfn_generic,1,10.1073/pnas.2219756120,"[""10.1073/pnas.2219756120"",""Forskolin-loaded fibrin-PLGA-sintered microsphere scaffold"",[""1× PBS (phosphate-buffed saline)"","""",""37""]]",2,0.1472899317741394,38.58121214019275,1.0,0.0970491804182529
+pfn_generic,0,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",4,0.4745127372443676,13.32524464361346,0.25,0.4158370662480593
+pfn_generic,1,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",3,0.6424865225950877,9.598197319458848,0.0,0.5743921200434366
+pfn_generic,2,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",2,0.2712276875972748,28.30654085671803,0.0,0.1818192824721336
+pfn_generic,0,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",4,0.358784981071949,18.882890838929924,0.75,0.2922434937208891
+pfn_generic,1,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",3,0.6230193475882212,10.203489583072468,0.0,0.5733502010504404
+pfn_generic,2,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",2,0.3637889921665191,21.635459269122137,0.0,0.2749954983592033
+pfn_kinetics_only,0,10.1002/smll.202503470,"[""10.1002/smll.202503470"",""HEP/CSMP-islets"",["""","""",""""]]",3,0.1920274291187524,32.01974076953724,1.0,0.1101180873811245
+pfn_kinetics_only,1,10.1002/smll.202503470,"[""10.1002/smll.202503470"",""HEP/CSMP-islets"",["""","""",""""]]",2,0.035870436578989,67.54528883510923,1.0,0.0204996173270046
+pfn_kinetics_only,0,10.1073/pnas.2219756120,"[""10.1073/pnas.2219756120"",""Forskolin-loaded fibrin-PLGA-sintered microsphere scaffold"",[""1× PBS (phosphate-buffed saline)"","""",""37""]]",3,0.6558491090933481,8.843538116265279,0.0,0.621884415547053
+pfn_kinetics_only,1,10.1073/pnas.2219756120,"[""10.1073/pnas.2219756120"",""Forskolin-loaded fibrin-PLGA-sintered microsphere scaffold"",[""1× PBS (phosphate-buffed saline)"","""",""37""]]",2,0.221837967634201,31.647597659208277,0.5,0.1418278962373733
+pfn_kinetics_only,0,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",4,0.332765307277441,22.5319012305698,0.5,0.2546695619821548
+pfn_kinetics_only,1,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",3,0.6741641461849213,8.5270015929827,0.0,0.6169425050417582
+pfn_kinetics_only,2,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",2,0.2030009031295776,34.59324525155699,0.0,0.1383046209812164
+pfn_kinetics_only,0,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",4,0.2088768035173416,30.391954468331733,1.0,0.1434650691226124
+pfn_kinetics_only,1,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",3,0.1764122545719146,36.3334278105913,1.0,0.1069665215909481
+pfn_kinetics_only,2,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",2,0.1372952759265899,42.93524998204206,1.0,0.0757145024836063
+pfn_assay_shift_only,0,10.1002/smll.202503470,"[""10.1002/smll.202503470"",""HEP/CSMP-islets"",["""","""",""""]]",3,0.1288114978621403,39.44074191147271,1.0,0.0684014900277058
+pfn_assay_shift_only,1,10.1002/smll.202503470,"[""10.1002/smll.202503470"",""HEP/CSMP-islets"",["""","""",""""]]",2,0.2713604010641575,26.257970777966293,0.0,0.2001797668635845
+pfn_assay_shift_only,0,10.1073/pnas.2219756120,"[""10.1073/pnas.2219756120"",""Forskolin-loaded fibrin-PLGA-sintered microsphere scaffold"",[""1× PBS (phosphate-buffed saline)"","""",""37""]]",3,0.683913936217626,7.963216080764951,0.0,0.6655059258143107
+pfn_assay_shift_only,1,10.1073/pnas.2219756120,"[""10.1073/pnas.2219756120"",""Forskolin-loaded fibrin-PLGA-sintered microsphere scaffold"",[""1× PBS (phosphate-buffed saline)"","""",""37""]]",2,0.2783611714839935,27.72231321653329,0.0,0.2221633046865463
+pfn_assay_shift_only,0,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",4,0.5148823522031307,12.93652838710095,0.0,0.4993800371885299
+pfn_assay_shift_only,1,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",3,0.676666667064031,8.44680091292183,0.0,0.7665934165318807
+pfn_assay_shift_only,2,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",2,0.2310645133256912,31.261468309641884,0.5,0.1460864916443824
+pfn_assay_shift_only,0,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",4,0.4499458707869053,15.67605754022516,0.0,0.3637555241584778
+pfn_assay_shift_only,1,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",3,0.676666667064031,8.44680091292183,0.0,0.6332441767056783
+pfn_assay_shift_only,2,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",2,0.1288092136383056,42.76409881545912,1.0,0.0684079211205244
+pfn_full,0,10.1002/smll.202503470,"[""10.1002/smll.202503470"",""HEP/CSMP-islets"",["""","""",""""]]",3,0.1122764342774947,46.4823633658321,1.0,0.0364722454299529
+pfn_full,1,10.1002/smll.202503470,"[""10.1002/smll.202503470"",""HEP/CSMP-islets"",["""","""",""""]]",2,0.0350000001490116,70.6018809511631,1.0,0.0375582929700613
+pfn_full,0,10.1073/pnas.2219756120,"[""10.1073/pnas.2219756120"",""Forskolin-loaded fibrin-PLGA-sintered microsphere scaffold"",[""1× PBS (phosphate-buffed saline)"","""",""37""]]",3,0.6446592609087626,9.239986291247376,0.0,0.5913047989209493
+pfn_full,1,10.1073/pnas.2219756120,"[""10.1073/pnas.2219756120"",""Forskolin-loaded fibrin-PLGA-sintered microsphere scaffold"",[""1× PBS (phosphate-buffed saline)"","""",""37""]]",2,0.1671133339405059,37.496034987293,1.0,0.1002367138862609
+pfn_full,0,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",4,0.3720320574939251,18.775268335520565,0.5,0.2984685059636831
+pfn_full,1,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",3,0.6003686885039011,11.071347898639845,0.0,0.533584733804067
+pfn_full,2,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",2,0.5161608159542084,14.356171848817226,0.0,0.437252938747406
+pfn_full,0,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",4,0.1757674477994442,36.21072923213742,1.0,0.1163608096539974
+pfn_full,1,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",3,0.3127865691979726,24.635006078403123,0.0,0.2160817186037699
+pfn_full,2,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",2,0.2664583623409271,28.60503047385889,0.0,0.1802955046296119
+pfn_full_bag8,0,10.1002/smll.202503470,"[""10.1002/smll.202503470"",""HEP/CSMP-islets"",["""","""",""""]]",3,0.1734969361374775,37.47862705522982,1.0,0.0662655221919218
+pfn_full_bag8,1,10.1002/smll.202503470,"[""10.1002/smll.202503470"",""HEP/CSMP-islets"",["""","""",""""]]",2,0.0604851283133029,57.6154546617822,1.0,0.0283359140157699
+pfn_full_bag8,0,10.1073/pnas.2219756120,"[""10.1073/pnas.2219756120"",""Forskolin-loaded fibrin-PLGA-sintered microsphere scaffold"",[""1× PBS (phosphate-buffed saline)"","""",""37""]]",3,0.474707747499148,15.662081574338586,1.0,0.3876935640970866
+pfn_full_bag8,1,10.1073/pnas.2219756120,"[""10.1073/pnas.2219756120"",""Forskolin-loaded fibrin-PLGA-sintered microsphere scaffold"",[""1× PBS (phosphate-buffed saline)"","""",""37""]]",2,0.1547308266162872,39.50033156783228,1.0,0.101043876260519
+pfn_full_bag8,0,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",4,0.3094723708927631,24.276520826766344,1.0,0.2043804172426462
+pfn_full_bag8,1,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",3,0.3939525584379832,20.09769764904325,0.0,0.2819164544343948
+pfn_full_bag8,2,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",2,0.3085167706012726,25.513161937233377,0.0,0.1891205161809921
+pfn_full_bag8,0,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",4,0.1552276946604252,37.40938973169601,1.0,0.113439692184329
+pfn_full_bag8,1,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",3,0.2741171717643738,27.619788051011295,0.3333333333333333,0.1682692070802053
+pfn_full_bag8,2,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",2,0.2566129565238952,29.46818149782536,1.0,0.1565230712294578
+xgboost,0,10.1002/smll.202503470,"[""10.1002/smll.202503470"",""HEP/CSMP-islets"",["""","""",""""]]",3,0.0367084400107463,69.8275483753995,,
+xgboost,1,10.1002/smll.202503470,"[""10.1002/smll.202503470"",""HEP/CSMP-islets"",["""","""",""""]]",2,0.058320190757513,60.40056135748467,,
+xgboost,0,10.1073/pnas.2219756120,"[""10.1073/pnas.2219756120"",""Forskolin-loaded fibrin-PLGA-sintered microsphere scaffold"",[""1× PBS (phosphate-buffed saline)"","""",""37""]]",3,0.6239785322298607,10.129192929647104,,
+xgboost,1,10.1073/pnas.2219756120,"[""10.1073/pnas.2219756120"",""Forskolin-loaded fibrin-PLGA-sintered microsphere scaffold"",[""1× PBS (phosphate-buffed saline)"","""",""37""]]",2,0.7599999904632568,5.865738281515505,,
+xgboost,0,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",4,0.189343761652708,32.18195055229221,,
+xgboost,1,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",3,0.4012945791085561,19.715253945641024,,
+xgboost,2,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",2,0.2781404256820678,26.9029878427543,,
+xgboost,0,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",4,0.1048231571912765,41.83938796947284,,
+xgboost,1,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",3,0.1419161011775334,40.43444676152169,,
+xgboost,2,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",2,0.1134236305952072,47.06683450441962,,
+mechanistic_fit,0,10.1002/smll.202503470,"[""10.1002/smll.202503470"",""HEP/CSMP-islets"",["""","""",""""]]",3,0.0944877071342132,40.1632544453118,,
+mechanistic_fit,1,10.1002/smll.202503470,"[""10.1002/smll.202503470"",""HEP/CSMP-islets"",["""","""",""""]]",2,0.1399906519007802,35.77738477420084,,
+mechanistic_fit,0,10.1073/pnas.2219756120,"[""10.1073/pnas.2219756120"",""Forskolin-loaded fibrin-PLGA-sintered microsphere scaffold"",[""1× PBS (phosphate-buffed saline)"","""",""37""]]",3,0.6357977564091191,9.712409303509917,,
+mechanistic_fit,1,10.1073/pnas.2219756120,"[""10.1073/pnas.2219756120"",""Forskolin-loaded fibrin-PLGA-sintered microsphere scaffold"",[""1× PBS (phosphate-buffed saline)"","""",""37""]]",2,0.6829823428874839,8.277142683262824,,
+mechanistic_fit,0,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",4,0.0534648402062826,59.82302173967137,,
+mechanistic_fit,1,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",3,0.0583413224544692,57.83573408035066,,
+mechanistic_fit,2,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",2,0.0268952446564869,74.1791723899621,,
+mechanistic_fit,0,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",4,0.0449075225736155,64.34732081866642,,
+mechanistic_fit,1,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",3,0.0424459583566272,64.5762366731757,,
+mechanistic_fit,2,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",2,0.0268952718810256,74.17915652303509,,
+lightgbm_all_source,0,10.1002/smll.202503470,"[""10.1002/smll.202503470"",""HEP/CSMP-islets"",["""","""",""""]]",3,0.3066572047151024,19.632398535548745,,
+lightgbm_all_source,1,10.1002/smll.202503470,"[""10.1002/smll.202503470"",""HEP/CSMP-islets"",["""","""",""""]]",2,0.3480923219416618,20.138813314619043,,
+lightgbm_all_source,0,10.1073/pnas.2219756120,"[""10.1073/pnas.2219756120"",""Forskolin-loaded fibrin-PLGA-sintered microsphere scaffold"",[""1× PBS (phosphate-buffed saline)"","""",""37""]]",3,0.4394152871889297,17.574665222331703,,
+lightgbm_all_source,1,10.1073/pnas.2219756120,"[""10.1073/pnas.2219756120"",""Forskolin-loaded fibrin-PLGA-sintered microsphere scaffold"",[""1× PBS (phosphate-buffed saline)"","""",""37""]]",2,0.2842711278785029,27.2476674595503,,
+lightgbm_all_source,0,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",4,0.436182746307615,17.228295591614113,,
+lightgbm_all_source,1,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",3,0.4249304157924141,18.56187450046899,,
+lightgbm_all_source,2,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""PLA/GA/TMC MS"",["""","""",""37""]]",2,0.2440891906783442,29.79986463367001,,
+lightgbm_all_source,0,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",4,0.436182746307615,17.228295591614113,,
+lightgbm_all_source,1,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",3,0.4249304157924141,18.56187450046899,,
+lightgbm_all_source,2,10.3390/bioengineering9120754,"[""10.3390/bioengineering9120754"",""SDF-1α-loaded PLA/GA/TMC microspheres"",["""","""",""37""]]",2,0.2440891906783442,29.79986463367001,,

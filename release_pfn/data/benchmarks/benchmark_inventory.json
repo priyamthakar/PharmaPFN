@@ -1,0 +1,103 @@
+{
+  "downloads": {
+    "Dataset_17_feat.csv": {
+      "url": "https://raw.githubusercontent.com/the-matter-lab/long-acting-injectables/main/few_shot_models/Dataset_17_feat.csv",
+      "format": "csv",
+      "sha256": "caf14ea5c7c050cdae86b635e0b8a55dd3fd808de8cf34d71c37547e6f2e3290",
+      "rows": 3783,
+      "curves": 181,
+      "groups": 34,
+      "duplicate_rows": 1
+    },
+    "Dataset_14_feat.tsv": {
+      "url": "https://raw.githubusercontent.com/the-matter-lab/long-acting-injectables/main/zero_shot_models/Dataset_14_feat.tsv",
+      "format": "xlsx",
+      "sha256": "cb045c5162fb5d6f6f1786f24d2dbd060eeed8d22843044feba4e415cb7cd323",
+      "rows": 3783,
+      "curves": 181,
+      "groups": 34,
+      "duplicate_rows": 0
+    }
+  },
+  "bannigan_crosscheck": {
+    "shared_curve_group_identities": 181,
+    "primary_only_identities": 0,
+    "crosscheck_only_identities": 0
+  },
+  "bannigan_milestone_columns_excluded": [
+    "T=0.25",
+    "T=0.5",
+    "T=1.0"
+  ],
+  "bannigan_deduplicated_rows": 1,
+  "bannigan_deduplication_details": [
+    {
+      "Experimental_index": 73,
+      "Time": 0.0,
+      "input_release_fractions": [
+        0.0,
+        0.01
+      ],
+      "averaged_release_fraction": 0.005,
+      "rows_removed": 1
+    }
+  ],
+  "microsphere_lit_ext": {
+    "input_present": true,
+    "eligible_verified_curves": 4,
+    "input_sha256": "e49aa2052b7109044aaa4d97231c768da02968598559f5b4feee13d26e2662e5",
+    "input_rows": 3780,
+    "curves_passing_point_filters": 4,
+    "duplicate_rows_removed": 0,
+    "doi_overlap_audit": {
+      "bannigan_publication_doi": "10.1038/s41467-022-35343-w",
+      "publication_doi_matches": [],
+      "bannigan_row_level_dois_available": false
+    }
+  },
+  "packed": {
+    "lai_bannigan": {
+      "rows": 3782,
+      "curves": 181,
+      "groups": 34,
+      "max_release_fraction": 1.07,
+      "release_fraction_above_one_count": 34,
+      "sha256": "95873b8cc23c741b19ae8a49c2c4841443dacfe03adac529b59f2ffd85cfb0b0"
+    },
+    "microsphere_lit_ext": {
+      "rows": 14,
+      "curves": 4,
+      "groups": 3,
+      "max_release_fraction": 0.83,
+      "release_fraction_above_one_count": 0,
+      "sha256": "225912260a556dec6a930e002195d826b717a6d60a8e9d712a069ce2df48b81b"
+    }
+  },
+  "eval_splits_sha256": "91eedbb53a3de9710a012d050a842ff146b66070edbaf98d2bb5b8385a313947",
+  "leakage_audit": {
+    "lai_bannigan_lodgo": {
+      "n_splits": 899,
+      "curve_id_overlap_count": 0,
+      "lodgo_group_id_overlap_count": 0,
+      "static_hash_collision_count": 0,
+      "unique_static_hash_collision_pairs": 0,
+      "valid": true
+    },
+    "lai_bannigan_lofo": {
+      "n_splits": 899,
+      "curve_id_overlap_count": 0,
+      "lodgo_group_id_overlap_count": 0,
+      "static_hash_collision_count": 30,
+      "unique_static_hash_collision_pairs": 6,
+      "valid": true
+    },
+    "microsphere_lit_ext": {
+      "n_splits": 10,
+      "curve_id_overlap_count": 0,
+      "lodgo_group_id_overlap_count": 0,
+      "static_hash_collision_count": 0,
+      "unique_static_hash_collision_pairs": 0,
+      "valid": true
+    }
+  }
+}

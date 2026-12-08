@@ -1,0 +1,328 @@
+[2026-12-03T13:00:20Z] Persistent /jfs sync watcher PID=3106
+==================================================================
+[2026-12-03T13:00:20Z] STEP 1: Finish Seed 43 (25k -> 30k) & Train Seed 44 (0 -> 30k) [micro=32, grad_accum=2 -> eff=32]
+==================================================================
+[2026-12-03T13:00:20Z] [TRAIN] full 4.11M seed=43 (--resume) -> results/secondary_full_4m_seed43
+Resumed from step 25000
+FormulationPFN (full) params: 4,110,948 on cuda | effective batch 32 (32 x 1)
+[step  25100/30000] lr=5.88e-05 | nll=0.8739 | 7.9 eps/s
+[step  25200/30000] lr=5.75e-05 | nll=0.8833 | 100.3 eps/s
+[step  25300/30000] lr=5.62e-05 | nll=0.8615 | 106.6 eps/s
+[step  25400/30000] lr=5.49e-05 | nll=0.8637 | 101.9 eps/s
+[step  25500/30000] lr=5.36e-05 | nll=0.8554 | 102.3 eps/s
+  [VAL step 25500] val_nll=0.8481 | val_mae=0.4968 | val_cov90=0.8855 | val_winkler90=2.7494 | val_crps=0.3540
+[step  25600/30000] lr=5.24e-05 | nll=0.8593 | 62.3 eps/s
+[step  25700/30000] lr=5.12e-05 | nll=0.8672 | 103.1 eps/s
+[step  25800/30000] lr=5.00e-05 | nll=0.8476 | 102.7 eps/s
+[step  25900/30000] lr=4.88e-05 | nll=0.8815 | 103.5 eps/s
+[step  26000/30000] lr=4.77e-05 | nll=0.8808 | 127.3 eps/s
+[step  26100/30000] lr=4.66e-05 | nll=0.8654 | 138.9 eps/s
+[step  26200/30000] lr=4.55e-05 | nll=0.8640 | 132.8 eps/s
+[step  26300/30000] lr=4.45e-05 | nll=0.8861 | 121.3 eps/s
+[step  26400/30000] lr=4.35e-05 | nll=0.8605 | 128.6 eps/s
+[step  26500/30000] lr=4.25e-05 | nll=0.8520 | 124.7 eps/s
+[step  26600/30000] lr=4.15e-05 | nll=0.8630 | 125.2 eps/s
+[step  26700/30000] lr=4.05e-05 | nll=0.8616 | 119.0 eps/s
+[step  26800/30000] lr=3.96e-05 | nll=0.8584 | 120.0 eps/s
+[step  26900/30000] lr=3.87e-05 | nll=0.8326 | 121.5 eps/s
+[step  27000/30000] lr=3.79e-05 | nll=0.8734 | 123.0 eps/s
+  [VAL step 27000] val_nll=0.8464 | val_mae=0.4980 | val_cov90=0.9093 | val_winkler90=2.7506 | val_crps=0.3541
+[step  27100/30000] lr=3.70e-05 | nll=0.8731 | 74.4 eps/s
+[step  27200/30000] lr=3.62e-05 | nll=0.8600 | 119.6 eps/s
+[step  27300/30000] lr=3.54e-05 | nll=0.8579 | 120.6 eps/s
+[step  27400/30000] lr=3.47e-05 | nll=0.8654 | 120.9 eps/s
+[step  27500/30000] lr=3.40e-05 | nll=0.8386 | 128.6 eps/s
+[step  27600/30000] lr=3.33e-05 | nll=0.8473 | 124.5 eps/s
+[step  27700/30000] lr=3.26e-05 | nll=0.8521 | 128.1 eps/s
+[step  27800/30000] lr=3.20e-05 | nll=0.8436 | 115.8 eps/s
+[step  27900/30000] lr=3.13e-05 | nll=0.8539 | 119.2 eps/s
+[step  28000/30000] lr=3.07e-05 | nll=0.8715 | 118.2 eps/s
+[step  28100/30000] lr=3.02e-05 | nll=0.8538 | 117.0 eps/s
+[step  28200/30000] lr=2.97e-05 | nll=0.8526 | 105.9 eps/s
+[step  28300/30000] lr=2.92e-05 | nll=0.8521 | 117.7 eps/s
+[step  28400/30000] lr=2.87e-05 | nll=0.8696 | 115.7 eps/s
+[step  28500/30000] lr=2.82e-05 | nll=0.8730 | 117.6 eps/s
+  [VAL step 28500] val_nll=0.8449 | val_mae=0.4967 | val_cov90=0.9041 | val_winkler90=2.7377 | val_crps=0.3538
+[step  28600/30000] lr=2.78e-05 | nll=0.8694 | 72.9 eps/s
+[step  28700/30000] lr=2.74e-05 | nll=0.8657 | 116.3 eps/s
+[step  28800/30000] lr=2.71e-05 | nll=0.8792 | 110.2 eps/s
+[step  28900/30000] lr=2.67e-05 | nll=0.8663 | 123.1 eps/s
+[step  29000/30000] lr=2.64e-05 | nll=0.8655 | 130.7 eps/s
+[step  29100/30000] lr=2.62e-05 | nll=0.8529 | 125.0 eps/s
+[step  29200/30000] lr=2.59e-05 | nll=0.8682 | 121.0 eps/s
+[step  29300/30000] lr=2.57e-05 | nll=0.8794 | 122.4 eps/s
+[step  29400/30000] lr=2.55e-05 | nll=0.8607 | 113.9 eps/s
+[step  29500/30000] lr=2.54e-05 | nll=0.8778 | 116.4 eps/s
+[step  29600/30000] lr=2.52e-05 | nll=0.8548 | 116.3 eps/s
+[step  29700/30000] lr=2.51e-05 | nll=0.8599 | 115.6 eps/s
+[step  29800/30000] lr=2.51e-05 | nll=0.8643 | 122.4 eps/s
+[step  29900/30000] lr=2.50e-05 | nll=0.8702 | 120.3 eps/s
+[step  30000/30000] lr=2.50e-05 | nll=0.8559 | 120.4 eps/s
+  [VAL step 30000] val_nll=0.8443 | val_mae=0.4975 | val_cov90=0.8975 | val_winkler90=2.7376 | val_crps=0.3538
+[2026-12-03T13:30:58Z] Synced results -> /jfs/workspaces/workspace-cca76221-e9d1-4b58-8b25-848471bab461/FormulationPFN_backup
+[2026-12-03T13:30:58Z] [EVAL] full seed=43 step_30000.pt (with --save-logits) -> results/eval_secondary_full_seed43
+Traceback (most recent call last):
+  File "/home/user/FormulationPFN/scripts/03_eval_cross_lab_kshot.py", line 30, in <module>
+    from formulation_pfn import datasets
+  File "/home/user/FormulationPFN/src/formulation_pfn/datasets.py", line 20, in <module>
+    from rdkit import Chem
+ModuleNotFoundError: No module named 'rdkit'
+[2026-12-03T13:44:00Z] Persistent /jfs sync watcher PID=4903
+==================================================================
+[2026-12-03T13:44:00Z] STEP 1: Finish Seed 43 (25k -> 30k) & Train Seed 44 (0 -> 30k) [micro=32, grad_accum=2 -> eff=32]
+==================================================================
+[2026-12-03T13:44:00Z] [SKIP] Seed 43 already completed 30000 steps
+[2026-12-03T13:44:00Z] [EVAL] full seed=43 step_30000.pt (with --save-logits) -> results/eval_secondary_full_seed43
+Wrote 1965 split results and 45 summaries to results/eval_secondary_full_seed43
+Folds 1965/1965 | ok 1965 | error 0 | skipped 0
+[2026-12-03T13:48:51Z] Synced results -> /jfs/workspaces/workspace-cca76221-e9d1-4b58-8b25-848471bab461/FormulationPFN_backup
+[2026-12-03T13:48:51Z] [TRAIN] full 4.11M seed=44 (fresh) -> results/secondary_full_4m_seed44
+FormulationPFN (full) params: 4,110,948 on cuda | effective batch 32 (32 x 1)
+[step    100/30000] lr=3.33e-05 | nll=1.5496 | 38.2 eps/s
+[step    200/30000] lr=6.67e-05 | nll=1.4999 | 70.8 eps/s
+[step    300/30000] lr=1.00e-04 | nll=1.4788 | 70.4 eps/s
+[step    400/30000] lr=1.33e-04 | nll=1.4933 | 67.7 eps/s
+[step    500/30000] lr=1.67e-04 | nll=1.4908 | 68.5 eps/s
+[step    600/30000] lr=2.00e-04 | nll=1.4895 | 72.1 eps/s
+[step    700/30000] lr=2.33e-04 | nll=1.4887 | 69.6 eps/s
+[step    800/30000] lr=2.67e-04 | nll=1.4968 | 70.0 eps/s
+[step    900/30000] lr=3.00e-04 | nll=1.5108 | 71.0 eps/s
+[step   1000/30000] lr=3.33e-04 | nll=1.4875 | 71.8 eps/s
+[step   1100/30000] lr=3.67e-04 | nll=1.4655 | 66.7 eps/s
+[step   1200/30000] lr=4.00e-04 | nll=1.3808 | 66.2 eps/s
+[step   1300/30000] lr=4.33e-04 | nll=1.2968 | 67.9 eps/s
+[step   1400/30000] lr=4.67e-04 | nll=1.2161 | 69.7 eps/s
+[step   1500/30000] lr=5.00e-04 | nll=1.2020 | 67.7 eps/s
+  [VAL step 1500] val_nll=1.1685 | val_mae=0.6114 | val_cov90=0.8864 | val_winkler90=3.4968 | val_crps=0.4401
+[step   1600/30000] lr=5.00e-04 | nll=1.1541 | 39.2 eps/s
+[step   1700/30000] lr=5.00e-04 | nll=1.1275 | 67.6 eps/s
+[step   1800/30000] lr=5.00e-04 | nll=1.1236 | 69.1 eps/s
+[step   1900/30000] lr=5.00e-04 | nll=1.0984 | 71.2 eps/s
+[step   2000/30000] lr=5.00e-04 | nll=1.0996 | 70.1 eps/s
+[step   2100/30000] lr=4.99e-04 | nll=1.0649 | 69.7 eps/s
+[step   2200/30000] lr=4.99e-04 | nll=1.0804 | 86.2 eps/s
+[step   2300/30000] lr=4.99e-04 | nll=1.0550 | 67.1 eps/s
+[step   2400/30000] lr=4.99e-04 | nll=1.0595 | 69.7 eps/s
+[step   2500/30000] lr=4.99e-04 | nll=1.0576 | 72.6 eps/s
+[step   2600/30000] lr=4.98e-04 | nll=1.0416 | 70.9 eps/s
+[step   2700/30000] lr=4.98e-04 | nll=1.0448 | 72.4 eps/s
+[step   2800/30000] lr=4.98e-04 | nll=1.0461 | 70.8 eps/s
+[step   2900/30000] lr=4.97e-04 | nll=1.0360 | 70.0 eps/s
+[step   3000/30000] lr=4.97e-04 | nll=1.0199 | 69.0 eps/s
+  [VAL step 3000] val_nll=1.0075 | val_mae=0.5460 | val_cov90=0.9127 | val_winkler90=3.1121 | val_crps=0.3928
+[step   3100/30000] lr=4.96e-04 | nll=1.0263 | 40.2 eps/s
+[step   3200/30000] lr=4.96e-04 | nll=1.0201 | 69.1 eps/s
+[step   3300/30000] lr=4.95e-04 | nll=1.0218 | 73.0 eps/s
+[step   3400/30000] lr=4.95e-04 | nll=1.0067 | 66.6 eps/s
+[step   3500/30000] lr=4.94e-04 | nll=1.0154 | 69.3 eps/s
+[step   3600/30000] lr=4.94e-04 | nll=1.0182 | 69.8 eps/s
+[step   3700/30000] lr=4.93e-04 | nll=1.0150 | 68.5 eps/s
+[step   3800/30000] lr=4.92e-04 | nll=1.0086 | 71.1 eps/s
+[step   3900/30000] lr=4.92e-04 | nll=1.0137 | 70.4 eps/s
+[step   4000/30000] lr=4.91e-04 | nll=0.9912 | 68.5 eps/s
+[step   4100/30000] lr=4.90e-04 | nll=0.9856 | 69.1 eps/s
+[step   4200/30000] lr=4.90e-04 | nll=0.9952 | 67.2 eps/s
+[step   4300/30000] lr=4.89e-04 | nll=0.9948 | 70.5 eps/s
+[step   4400/30000] lr=4.88e-04 | nll=0.9743 | 69.5 eps/s
+[step   4500/30000] lr=4.87e-04 | nll=0.9842 | 70.3 eps/s
+  [VAL step 4500] val_nll=0.9690 | val_mae=0.5332 | val_cov90=0.8939 | val_winkler90=3.0002 | val_crps=0.3830
+[step   4600/30000] lr=4.86e-04 | nll=0.9926 | 40.3 eps/s
+[step   4700/30000] lr=4.85e-04 | nll=0.9927 | 70.7 eps/s
+[step   4800/30000] lr=4.84e-04 | nll=0.9863 | 70.6 eps/s
+[step   4900/30000] lr=4.84e-04 | nll=0.9814 | 70.3 eps/s
+[step   5000/30000] lr=4.83e-04 | nll=0.9703 | 71.8 eps/s
+[step   5100/30000] lr=4.82e-04 | nll=0.9745 | 69.0 eps/s
+[step   5200/30000] lr=4.81e-04 | nll=0.9823 | 71.9 eps/s
+[step   5300/30000] lr=4.79e-04 | nll=0.9632 | 68.5 eps/s
+[step   5400/30000] lr=4.78e-04 | nll=0.9815 | 70.8 eps/s
+[step   5500/30000] lr=4.77e-04 | nll=0.9801 | 83.9 eps/s
+[step   5600/30000] lr=4.76e-04 | nll=0.9587 | 70.2 eps/s
+[step   5700/30000] lr=4.75e-04 | nll=0.9740 | 69.8 eps/s
+[step   5800/30000] lr=4.74e-04 | nll=0.9732 | 69.5 eps/s
+[step   5900/30000] lr=4.73e-04 | nll=0.9551 | 65.5 eps/s
+[step   6000/30000] lr=4.71e-04 | nll=0.9700 | 71.0 eps/s
+  [VAL step 6000] val_nll=0.9573 | val_mae=0.5331 | val_cov90=0.8951 | val_winkler90=2.9856 | val_crps=0.3816
+[step   6100/30000] lr=4.70e-04 | nll=0.9648 | 40.4 eps/s
+[step   6200/30000] lr=4.69e-04 | nll=0.9776 | 72.5 eps/s
+[step   6300/30000] lr=4.68e-04 | nll=0.9759 | 69.8 eps/s
+[step   6400/30000] lr=4.66e-04 | nll=0.9629 | 65.8 eps/s
+[step   6500/30000] lr=4.65e-04 | nll=0.9673 | 70.7 eps/s
+[step   6600/30000] lr=4.63e-04 | nll=0.9515 | 71.9 eps/s
+[step   6700/30000] lr=4.62e-04 | nll=0.9823 | 68.3 eps/s
+[step   6800/30000] lr=4.61e-04 | nll=0.9513 | 72.3 eps/s
+[step   6900/30000] lr=4.59e-04 | nll=0.9704 | 67.5 eps/s
+[step   7000/30000] lr=4.58e-04 | nll=0.9525 | 72.6 eps/s
+[step   7100/30000] lr=4.56e-04 | nll=0.9557 | 67.7 eps/s
+[step   7200/30000] lr=4.55e-04 | nll=0.9601 | 69.6 eps/s
+[step   7300/30000] lr=4.53e-04 | nll=0.9610 | 70.8 eps/s
+[step   7400/30000] lr=4.52e-04 | nll=0.9484 | 68.2 eps/s
+[step   7500/30000] lr=4.50e-04 | nll=0.9364 | 69.0 eps/s
+  [VAL step 7500] val_nll=0.9496 | val_mae=0.5257 | val_cov90=0.8617 | val_winkler90=3.0014 | val_crps=0.3772
+[step   7600/30000] lr=4.48e-04 | nll=0.9440 | 39.6 eps/s
+[step   7700/30000] lr=4.47e-04 | nll=0.9428 | 71.6 eps/s
+[step   7800/30000] lr=4.45e-04 | nll=0.9529 | 67.8 eps/s
+[step   7900/30000] lr=4.43e-04 | nll=0.9529 | 69.4 eps/s
+[step   8000/30000] lr=4.42e-04 | nll=0.9529 | 71.1 eps/s
+[step   8100/30000] lr=4.40e-04 | nll=0.9452 | 67.7 eps/s
+[step   8200/30000] lr=4.38e-04 | nll=0.9526 | 70.0 eps/s
+[step   8300/30000] lr=4.36e-04 | nll=0.9387 | 69.2 eps/s
+[step   8400/30000] lr=4.35e-04 | nll=0.9283 | 66.8 eps/s
+[step   8500/30000] lr=4.33e-04 | nll=0.9546 | 69.8 eps/s
+[step   8600/30000] lr=4.31e-04 | nll=0.9418 | 69.9 eps/s
+[step   8700/30000] lr=4.29e-04 | nll=0.9282 | 68.1 eps/s
+[step   8800/30000] lr=4.27e-04 | nll=0.9219 | 85.8 eps/s
+[step   8900/30000] lr=4.25e-04 | nll=0.9502 | 68.7 eps/s
+[step   9000/30000] lr=4.23e-04 | nll=0.9428 | 93.0 eps/s
+  [VAL step 9000] val_nll=0.9226 | val_mae=0.5201 | val_cov90=0.9109 | val_winkler90=2.9037 | val_crps=0.3730
+[step   9100/30000] lr=4.21e-04 | nll=0.9283 | 40.5 eps/s
+[step   9200/30000] lr=4.19e-04 | nll=0.9494 | 68.2 eps/s
+[step   9300/30000] lr=4.18e-04 | nll=0.9344 | 71.3 eps/s
+[step   9400/30000] lr=4.16e-04 | nll=0.9397 | 66.9 eps/s
+[step   9500/30000] lr=4.13e-04 | nll=0.9416 | 69.2 eps/s
+[step   9600/30000] lr=4.11e-04 | nll=0.9378 | 72.6 eps/s
+[step   9700/30000] lr=4.09e-04 | nll=0.9281 | 68.7 eps/s
+[step   9800/30000] lr=4.07e-04 | nll=0.9436 | 68.6 eps/s
+[step   9900/30000] lr=4.05e-04 | nll=0.9401 | 69.4 eps/s
+[step  10000/30000] lr=4.03e-04 | nll=0.9343 | 71.2 eps/s
+[step  10100/30000] lr=4.01e-04 | nll=0.9289 | 68.7 eps/s
+[step  10200/30000] lr=3.99e-04 | nll=0.9303 | 68.6 eps/s
+[step  10300/30000] lr=3.97e-04 | nll=0.9480 | 68.5 eps/s
+[step  10400/30000] lr=3.95e-04 | nll=0.9121 | 72.4 eps/s
+[step  10500/30000] lr=3.92e-04 | nll=0.9450 | 66.6 eps/s
+  [VAL step 10500] val_nll=0.9089 | val_mae=0.5173 | val_cov90=0.8934 | val_winkler90=2.8810 | val_crps=0.3688
+[step  10600/30000] lr=3.90e-04 | nll=0.9212 | 40.1 eps/s
+[step  10700/30000] lr=3.88e-04 | nll=0.9259 | 67.6 eps/s
+[step  10800/30000] lr=3.86e-04 | nll=0.9183 | 69.7 eps/s
+[step  10900/30000] lr=3.84e-04 | nll=0.9248 | 68.8 eps/s
+[step  11000/30000] lr=3.81e-04 | nll=0.9359 | 69.3 eps/s
+[step  11100/30000] lr=3.79e-04 | nll=0.9346 | 70.5 eps/s
+[step  11200/30000] lr=3.77e-04 | nll=0.9135 | 71.2 eps/s
+[step  11300/30000] lr=3.74e-04 | nll=0.9320 | 68.1 eps/s
+[step  11400/30000] lr=3.72e-04 | nll=0.9123 | 69.9 eps/s
+[step  11500/30000] lr=3.70e-04 | nll=0.9089 | 69.4 eps/s
+[step  11600/30000] lr=3.67e-04 | nll=0.9368 | 68.4 eps/s
+[step  11700/30000] lr=3.65e-04 | nll=0.9328 | 69.4 eps/s
+[step  11800/30000] lr=3.63e-04 | nll=0.9222 | 70.7 eps/s
+[step  11900/30000] lr=3.60e-04 | nll=0.9280 | 71.0 eps/s
+[step  12000/30000] lr=3.58e-04 | nll=0.9207 | 68.4 eps/s
+  [VAL step 12000] val_nll=0.9065 | val_mae=0.5173 | val_cov90=0.9091 | val_winkler90=2.8898 | val_crps=0.3683
+[step  12100/30000] lr=3.56e-04 | nll=0.9169 | 45.7 eps/s
+[step  12200/30000] lr=3.53e-04 | nll=0.9214 | 66.2 eps/s
+[step  12300/30000] lr=3.51e-04 | nll=0.9083 | 69.5 eps/s
+[step  12400/30000] lr=3.48e-04 | nll=0.9132 | 69.5 eps/s
+[step  12500/30000] lr=3.46e-04 | nll=0.9276 | 73.6 eps/s
+[step  12600/30000] lr=3.43e-04 | nll=0.9088 | 68.3 eps/s
+[step  12700/30000] lr=3.41e-04 | nll=0.9253 | 71.5 eps/s
+[step  12800/30000] lr=3.38e-04 | nll=0.9323 | 71.2 eps/s
+[step  12900/30000] lr=3.36e-04 | nll=0.9268 | 68.2 eps/s
+[step  13000/30000] lr=3.33e-04 | nll=0.9022 | 65.4 eps/s
+[step  13100/30000] lr=3.31e-04 | nll=0.8941 | 66.7 eps/s
+[step  13200/30000] lr=3.28e-04 | nll=0.9171 | 68.6 eps/s
+[step  13300/30000] lr=3.26e-04 | nll=0.9187 | 68.5 eps/s
+[step  13400/30000] lr=3.23e-04 | nll=0.9125 | 68.7 eps/s
+[step  13500/30000] lr=3.21e-04 | nll=0.9219 | 68.6 eps/s
+  [VAL step 13500] val_nll=0.8979 | val_mae=0.5119 | val_cov90=0.9198 | val_winkler90=2.8579 | val_crps=0.3651
+[step  13600/30000] lr=3.18e-04 | nll=0.9089 | 40.2 eps/s
+[step  13700/30000] lr=3.16e-04 | nll=0.9065 | 70.4 eps/s
+[step  13800/30000] lr=3.13e-04 | nll=0.9208 | 68.6 eps/s
+[step  13900/30000] lr=3.11e-04 | nll=0.9160 | 68.1 eps/s
+[step  14000/30000] lr=3.08e-04 | nll=0.9147 | 67.6 eps/s
+[step  14100/30000] lr=3.05e-04 | nll=0.9016 | 69.5 eps/s
+[step  14200/30000] lr=3.03e-04 | nll=0.9085 | 67.5 eps/s
+[step  14300/30000] lr=3.00e-04 | nll=0.9208 | 67.5 eps/s
+[step  14400/30000] lr=2.98e-04 | nll=0.9071 | 69.2 eps/s
+[step  14500/30000] lr=2.95e-04 | nll=0.8931 | 69.7 eps/s
+[step  14600/30000] lr=2.93e-04 | nll=0.9116 | 70.5 eps/s
+[step  14700/30000] lr=2.90e-04 | nll=0.9008 | 71.0 eps/s
+[step  14800/30000] lr=2.87e-04 | nll=0.9146 | 69.6 eps/s
+[step  14900/30000] lr=2.85e-04 | nll=0.9043 | 70.1 eps/s
+[step  15000/30000] lr=2.82e-04 | nll=0.9108 | 72.7 eps/s
+  [VAL step 15000] val_nll=0.9014 | val_mae=0.5148 | val_cov90=0.9037 | val_winkler90=2.8629 | val_crps=0.3676
+[step  15100/30000] lr=2.80e-04 | nll=0.8959 | 40.4 eps/s
+[step  15200/30000] lr=2.77e-04 | nll=0.9114 | 68.5 eps/s
+[step  15300/30000] lr=2.74e-04 | nll=0.9085 | 89.1 eps/s
+[step  15400/30000] lr=2.72e-04 | nll=0.8940 | 71.2 eps/s
+[step  15500/30000] lr=2.69e-04 | nll=0.8913 | 70.9 eps/s
+[step  15600/30000] lr=2.66e-04 | nll=0.9011 | 71.8 eps/s
+[step  15700/30000] lr=2.64e-04 | nll=0.8876 | 68.4 eps/s
+[step  15800/30000] lr=2.61e-04 | nll=0.9168 | 67.5 eps/s
+[step  15900/30000] lr=2.59e-04 | nll=0.8834 | 68.4 eps/s
+[step  16000/30000] lr=2.56e-04 | nll=0.8999 | 71.0 eps/s
+[step  16100/30000] lr=2.53e-04 | nll=0.8955 | 69.9 eps/s
+[step  16200/30000] lr=2.51e-04 | nll=0.8821 | 68.0 eps/s
+[step  16300/30000] lr=2.48e-04 | nll=0.8960 | 70.8 eps/s
+[step  16400/30000] lr=2.46e-04 | nll=0.8842 | 66.6 eps/s
+[step  16500/30000] lr=2.43e-04 | nll=0.9091 | 67.8 eps/s
+  [VAL step 16500] val_nll=0.8776 | val_mae=0.5061 | val_cov90=0.8986 | val_winkler90=2.8173 | val_crps=0.3613
+[step  16600/30000] lr=2.40e-04 | nll=0.9020 | 39.4 eps/s
+[step  16700/30000] lr=2.38e-04 | nll=0.8922 | 67.0 eps/s
+[step  16800/30000] lr=2.35e-04 | nll=0.8941 | 68.5 eps/s
+[step  16900/30000] lr=2.32e-04 | nll=0.9004 | 67.8 eps/s
+[step  17000/30000] lr=2.30e-04 | nll=0.9135 | 69.3 eps/s
+[step  17100/30000] lr=2.27e-04 | nll=0.8925 | 66.0 eps/s
+[step  17200/30000] lr=2.25e-04 | nll=0.8934 | 68.8 eps/s
+[step  17300/30000] lr=2.22e-04 | nll=0.8901 | 68.9 eps/s
+[step  17400/30000] lr=2.20e-04 | nll=0.8917 | 68.6 eps/s
+[step  17500/30000] lr=2.17e-04 | nll=0.8899 | 67.6 eps/s
+[step  17600/30000] lr=2.14e-04 | nll=0.8875 | 68.7 eps/s
+[step  17700/30000] lr=2.12e-04 | nll=0.8785 | 68.6 eps/s
+[step  17800/30000] lr=2.09e-04 | nll=0.8966 | 68.2 eps/s
+[step  17900/30000] lr=2.07e-04 | nll=0.8965 | 68.9 eps/s
+[step  18000/30000] lr=2.04e-04 | nll=0.8984 | 66.9 eps/s
+  [VAL step 18000] val_nll=0.8739 | val_mae=0.5068 | val_cov90=0.9127 | val_winkler90=2.8047 | val_crps=0.3609
+[step  18100/30000] lr=2.02e-04 | nll=0.8924 | 40.9 eps/s
+[step  18200/30000] lr=1.99e-04 | nll=0.8780 | 69.0 eps/s
+[step  18300/30000] lr=1.97e-04 | nll=0.8966 | 69.9 eps/s
+[step  18400/30000] lr=1.94e-04 | nll=0.8754 | 69.7 eps/s
+[step  18500/30000] lr=1.92e-04 | nll=0.8902 | 71.1 eps/s
+[step  18600/30000] lr=1.89e-04 | nll=0.8736 | 88.7 eps/s
+[step  18700/30000] lr=1.87e-04 | nll=0.8960 | 67.9 eps/s
+[step  18800/30000] lr=1.84e-04 | nll=0.9029 | 68.9 eps/s
+[step  18900/30000] lr=1.82e-04 | nll=0.8972 | 67.7 eps/s
+[step  19000/30000] lr=1.79e-04 | nll=0.8978 | 115.1 eps/s
+[step  19100/30000] lr=1.77e-04 | nll=0.8929 | 152.8 eps/s
+[step  19200/30000] lr=1.74e-04 | nll=0.8964 | 105.1 eps/s
+[step  19300/30000] lr=1.72e-04 | nll=0.8966 | 140.2 eps/s
+[step  19400/30000] lr=1.70e-04 | nll=0.8896 | 94.0 eps/s
+[step  19500/30000] lr=1.67e-04 | nll=0.8755 | 142.2 eps/s
+  [VAL step 19500] val_nll=0.8695 | val_mae=0.5045 | val_cov90=0.8891 | val_winkler90=2.8019 | val_crps=0.3600
+[step  19600/30000] lr=1.65e-04 | nll=0.8824 | 59.0 eps/s
+[step  19700/30000] lr=1.62e-04 | nll=0.8657 | 104.1 eps/s
+[step  19800/30000] lr=1.60e-04 | nll=0.8911 | 105.8 eps/s
+[step  19900/30000] lr=1.58e-04 | nll=0.8869 | 103.6 eps/s
+[step  20000/30000] lr=1.55e-04 | nll=0.8761 | 98.6 eps/s
+[step  20100/30000] lr=1.53e-04 | nll=0.8881 | 102.9 eps/s
+[step  20200/30000] lr=1.51e-04 | nll=0.8697 | 96.4 eps/s
+[step  20300/30000] lr=1.48e-04 | nll=0.8721 | 100.3 eps/s
+[step  20400/30000] lr=1.46e-04 | nll=0.8866 | 97.4 eps/s
+[step  20500/30000] lr=1.44e-04 | nll=0.8807 | 99.4 eps/s
+[step  20600/30000] lr=1.41e-04 | nll=0.8895 | 102.5 eps/s
+[step  20700/30000] lr=1.39e-04 | nll=0.8692 | 93.2 eps/s
+[step  20800/30000] lr=1.37e-04 | nll=0.8913 | 101.7 eps/s
+[step  20900/30000] lr=1.35e-04 | nll=0.8841 | 98.4 eps/s
+[step  21000/30000] lr=1.33e-04 | nll=0.8742 | 99.7 eps/s
+  [VAL step 21000] val_nll=0.8691 | val_mae=0.5028 | val_cov90=0.8924 | val_winkler90=2.7977 | val_crps=0.3594
+[step  21100/30000] lr=1.30e-04 | nll=0.8664 | 60.1 eps/s
+[step  21200/30000] lr=1.28e-04 | nll=0.8831 | 105.7 eps/s
+[step  21300/30000] lr=1.26e-04 | nll=0.8596 | 98.0 eps/s
+[step  21400/30000] lr=1.24e-04 | nll=0.8793 | 101.2 eps/s
+[step  21500/30000] lr=1.22e-04 | nll=0.8456 | 98.5 eps/s
+[step  21600/30000] lr=1.20e-04 | nll=0.8855 | 101.1 eps/s
+[step  21700/30000] lr=1.18e-04 | nll=0.8725 | 102.0 eps/s
+[step  21800/30000] lr=1.16e-04 | nll=0.8579 | 101.7 eps/s
+[step  21900/30000] lr=1.14e-04 | nll=0.8658 | 96.7 eps/s
+[step  22000/30000] lr=1.12e-04 | nll=0.8511 | 102.8 eps/s
+[step  22100/30000] lr=1.10e-04 | nll=0.8793 | 96.8 eps/s
+[step  22200/30000] lr=1.08e-04 | nll=0.8674 | 104.0 eps/s
+[step  22300/30000] lr=1.06e-04 | nll=0.8855 | 103.3 eps/s
+[step  22400/30000] lr=1.04e-04 | nll=0.8611 | 98.4 eps/s
+[step  22500/30000] lr=1.02e-04 | nll=0.8653 | 100.7 eps/s
+  [VAL step 22500] val_nll=0.8578 | val_mae=0.5014 | val_cov90=0.8943 | val_winkler90=2.7769 | val_crps=0.3571
+[step  22600/30000] lr=9.97e-05 | nll=0.8717 | 58.7 eps/s
+[step  22700/30000] lr=9.78e-05 | nll=0.8894 | 99.9 eps/s
+[step  22800/30000] lr=9.60e-05 | nll=0.8888 | 101.4 eps/s
+[step  22900/30000] lr=9.41e-05 | nll=0.8678 | 106.0 eps/s
+[step  23000/30000] lr=9.23e-05 | nll=0.8701 | 93.3 eps/s
+[step  23100/30000] lr=9.05e-05 | nll=0.8722 | 100.5 eps/s
+[step  23200/30000] lr=8.87e-05 | nll=0.8654 | 102.5 eps/s
+[step  23300/30000] lr=8.69e-05 | nll=0.8634 | 101.8 eps/s

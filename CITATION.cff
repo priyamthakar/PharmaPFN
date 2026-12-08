@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "PharmaPFN: ReleasePFN and FormulationPFN Reproducibility Repository"
+message: "If you use this software, benchmark archives, or audited evaluation tables, please cite this work."
+type: software
+authors:
+  - family-names: "Thakar"
+    given-names: "Priyam"
+    affiliation: "Department of Pharmaceutics, Institute of Pharmacy, Nirma University, Ahmedabad, India"
+  - family-names: "Mehta"
+    given-names: "Tejal"
+    affiliation: "Department of Pharmaceutics, Institute of Pharmacy, Nirma University, Ahmedabad, India"
+    email: "tejal.shah@nirmauni.ac.in"
+repository-code: "https://github.com/priyamthakar/PharmaPFN"
+license: "Apache-2.0"
+keywords:
+  - prior-fitted networks
+  - in-context learning
+  - synthetic priors
+  - cross-lab formulation transfer
+  - drug-release forecasting
+  - long-acting injectables
+  - uncertainty quantification

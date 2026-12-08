@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "ablation": "full",
+  "config_hash": "f8643641e22255556fd7615fb4443070de0450aa54191964933f49d7296404ef",
+  "head_version": "full_support_half_normal_v2",
+  "synthetic_only": true,
+  "total_steps": 40,
+  "planned_steps": 40,
+  "best_val_nll": 1.4956718099747377,
+  "elapsed_seconds": 15.306421741999657,
+  "episodes_seen": 640,
+  "shard_dir_digest": null,
+  "val_shard_dir_digest": "78059dfb50475d51ea37a8980bd6c56a659faebd97415b79a599f04eb0aaa87a"
+}
