@@ -1,8 +1,8 @@
 # PharmaPFN Data Provenance & Claim-to-Source Ledger
 
-- **Generated (UTC):** `2026-12-08T09:39:00Z`
+- **Generated (UTC):** `2026-12-08T12:15:56Z`
 - **Audited Manuscript:** `ReleasePFN_and_FormulationPFN_Manuscript.docx`
-- **Manuscript SHA-256:** `297b539280975562dd1b50758c1ff118ce72c7bef0607ae409650e9cc4387d6e`
+- **Manuscript SHA-256:** `27281c629e9731a2f8ce58824c1f2aca0ab1404ae34d140c6b0b1c6430112aaf`
 - **Abstract Word Count:** `230` (≤ 250 limit)
 - **Verified Registry Claims:** `216/216`
 - **Machine-Readable Companion CSV:** `DATA_PROVENANCE_LEDGER.csv`
