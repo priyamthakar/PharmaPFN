@@ -35,9 +35,9 @@ This repository provides the complete code, protocol locks, frozen split manifes
 To keep `git clone` fast and lightweight, large binary model weights (`*.pt`, `35` checkpoints), raw per-row prediction dumps (`predictions.csv.gz`, `33` files), and saved distribution logits (`logits.npz`, `7` files) are distributed as versioned release archives on the **[`v1.0.0` GitHub Release](https://github.com/priyamthakar/PharmaPFN/releases/tag/v1.0.0)** alongside `SHA256SUMS.txt`:
 
 1. `formulation_pfn_checkpoints.tar.gz` — All `FormulationPFN` 2×2 factorial, checkpoint-scaling, and multi-seed `.pt` checkpoints.
-2. `release_pfn_checkpoints.tar.gz` — All `ReleasePFN` 2×2 factorial, `log1p`, and hash-salt `.pt` checkpoints.
-3. `predictions_and_logits.tar.gz` — All archived per-split `predictions.csv.gz` and `logits.npz` evaluation outputs.
-4. `SHA256SUMS.txt` — Exact SHA-256 checksums for every individual archived file (matching `DATA_PROVENANCE_LEDGER.csv` and Table S3).
+2. `release_pfn_checkpoints.tar.gz` — All `ReleasePFN` 2×2 factorial arm final checkpoints (`full`, `assay_shift_only`, `kinetics_only`, `generic`) plus the `full` arm `checkpoint_best.pt` (`5` `.pt` files; `log1p` and curve-code hash-salt checks are inference-time sensitivities on the frozen weights).
+3. `predictions_and_logits.tar.gz` — All archived per-split `predictions.csv.gz` (`33` files) and `logits.npz` (`7` files) evaluation outputs across primary, secondary, and external evaluations (including the archived predictions and logits for `eval_secondary_full_seed43_best`).
+4. `SHA256SUMS.txt` — Exact SHA-256 checksums for all `3` release archives and all `75` individual archived files, matching all `10/10` checkpoints in `DATA_PROVENANCE_LEDGER.csv` and `11/12` unique checkpoints in Table S3 (`secondary_full_4m_seed43/best.pt` reflects the final saved best checkpoint after completion of the 30,000-step run, while the archived `eval_secondary_full_seed43_best` predictions and logits are included in `predictions_and_logits.tar.gz`).
 
 To restore all checkpoints and raw predictions into their exact repository paths:
 
