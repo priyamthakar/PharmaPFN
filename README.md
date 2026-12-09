@@ -20,6 +20,7 @@ This repository provides the complete code, protocol locks, frozen split manifes
 
 ## Key Provenance & Summary Documents
 
+- **[`Supporting_Information_PharmaPFN.pdf`](./Supporting_Information_PharmaPFN.pdf)** — Compiled Supporting Information PDF (Tables S1–S10 inventory & formatted key summary tables, plus all 14 panels of Supplementary Figures S1–S6).
 - **[`DATA_PROVENANCE_LEDGER.md`](./DATA_PROVENANCE_LEDGER.md)** & **[`DATA_PROVENANCE_LEDGER.csv`](./DATA_PROVENANCE_LEDGER.csv)** — Complete claim-to-primary-source ledger (`216/216` verified manuscript claims) with SHA-256 digests for all 11 packed `.npz` benchmark archives, 5 frozen split manifests, and 10 trained model checkpoints.
 - **[`UNIFIED_RESULTS_SUMMARY.md`](./UNIFIED_RESULTS_SUMMARY.md)** — Audited numerical summary and boundary conditions across both static formulation transfer and longitudinal drug-release forecasting.
 - **[`provenance_manifest.json`](./provenance_manifest.json)** — Machine-readable SHA-256 checksum manifest covering tracked root documents, frozen split manifests, packed benchmark archives, core source/config files, and all `unified_paper/` tables, figures, and scripts.
